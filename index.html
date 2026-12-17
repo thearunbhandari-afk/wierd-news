@@ -1,57 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weird World News</title>
-<style>
-:root{--bg:#faf7f2;--card:#fff;--ink:#1d1b18;--mute:#6f6a60;--acc:#e0531f;--line:#e6dfd2}
-@media (prefers-color-scheme:dark){:root{--bg:#16140f;--card:#211e17;--ink:#f3eee3;--mute:#a79f8e;--acc:#ff7a45;--line:#343024}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:640px;margin:0 auto;padding:18px 16px 40px}
-h1{font-size:26px;margin:4px 0 2px}
-.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
-input{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
-.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:99px;font-size:14px;white-space:nowrap;cursor:pointer}
-.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
-a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;color:inherit;text-decoration:none}
-.t{font-weight:600;font-size:17px;line-height:1.35}
-.s{color:var(--mute);font-size:14px;margin-top:4px}
-.m{color:var(--acc);font-size:12px;margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
-.note{color:var(--mute);font-size:13px;margin-top:20px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111315">
+  <meta name="description" content="Curious, bizarre and extraordinary stories from around the world.">
+  <title>Weird World News — The wonderfully unusual</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101214;--panel:#191d20;--panel2:#202529;--ink:#f4f1e9;--muted:#a5aaa9;--line:#30373a;--accent:#ff7548;--accent2:#ffc36b;--good:#a8d8b9;--shadow:0 18px 50px #0005}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% -15%,#49302455,transparent 40%),var(--bg);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}
+    .shell{max-width:1160px;margin:auto;padding:28px 24px 64px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:8px 0 34px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .mark{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--accent),#f2b65e);color:#171311;font-size:25px;box-shadow:0 8px 30px #ff754833}
+    .brand-name{font-size:17px;font-weight:850;letter-spacing:.02em}
+    .brand-tag{display:block;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .live{color:var(--good);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    .hero{padding:56px 0 30px;max-width:800px}
+    .eyebrow{color:var(--accent2);font-size:12px;font-weight:750;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.065em;margin:14px 0 18px;max-width:780px}
+    h1 span{color:var(--accent)}
+    .intro{max-width:620px;color:#c0c2bd;font-size:17px;margin:0}
+    .toolbar{display:grid;grid-template-columns:minmax(220px,1fr) auto;gap:14px;align-items:center;margin:26px 0 12px}
+    .search-wrap{position:relative}
+    .search-wrap:before{content:"⌕";position:absolute;left:16px;top:7px;font-size:27px;color:var(--muted)}
+    input{width:100%;padding:14px 16px 14px 46px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:inherit;outline:none}
+    input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #ff754822}
+    .count{color:var(--muted);font-size:13px;text-align:right}
+    .chips{display:flex;gap:8px;overflow:auto;padding:10px 0 18px;scrollbar-width:thin}
+    .chip{flex:none;border:1px solid var(--line);background:transparent;color:#c9cbc7;padding:8px 14px;border-radius:99px;font:600 13px inherit;cursor:pointer}
+    .chip:hover,.chip.active{background:var(--accent);border-color:var(--accent);color:#1b1411}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:20px 0 14px}
+    .section-head h2{font-size:20px;letter-spacing:-.03em;margin:0}
+    .section-head p{margin:0;color:var(--muted);font-size:12px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card{min-width:0;overflow:hidden;background:linear-gradient(160deg,#202528,#171b1e);border:1px solid var(--line);border-radius:18px;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-4px);border-color:#87513c;box-shadow:var(--shadow)}
+    .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;background:linear-gradient(135deg,#35302a,#1b2427);display:block}
+    .thumb-placeholder{aspect-ratio:16/10;display:grid;place-items:center;background:radial-gradient(circle at 70% 20%,#ff754833,transparent 40%),linear-gradient(135deg,#292b2a,#171b1e);font-size:38px;color:#ff9b70}
+    .card-body{padding:17px 17px 15px;display:flex;flex-direction:column;flex:1}
+    .meta{display:flex;justify-content:space-between;gap:10px;color:var(--accent2);font-size:10px;font-weight:750;letter-spacing:.11em;text-transform:uppercase}
+    .date{color:var(--muted);font-weight:500;letter-spacing:0;white-space:nowrap}
+    .card h3{font-size:18px;line-height:1.28;letter-spacing:-.025em;margin:11px 0 8px}
+    .snippet{color:#b7bcb9;font-size:13px;line-height:1.55;margin:0 0 18px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .read{margin-top:auto;color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .state{grid-column:1/-1;text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}
+    .state strong{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+    footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    footer a{color:var(--accent2)}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.shell{padding:18px 15px 42px}header{padding-bottom:22px}.hero{padding:42px 0 22px}.intro{font-size:15px}.toolbar{grid-template-columns:1fr}.count{text-align:left}.grid{grid-template-columns:1fr;gap:13px}.card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:142px}.thumb,.thumb-placeholder{height:100%;min-height:142px;aspect-ratio:auto}.card-body{padding:12px}.card h3{font-size:15px;margin:7px 0}.snippet{font-size:12px;-webkit-line-clamp:2;margin-bottom:9px}.meta{font-size:9px}.date{display:none}.read{font-size:10px}h1{font-size:48px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
 </head>
 <body>
-<main>
-<h1>🌍 Weird World News</h1>
-<p class="sub" id="upd">Loading…</p>
-<input id="q" placeholder="Search headlines">
-<div class="chips" id="chips"></div>
-<div id="list"></div>
-<p class="note">Headlines link to the original publishers, who own the stories. Tap a card to read the full article at its source.</p>
-</main>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./" aria-label="Weird World News home">
+        <span class="mark">✳</span><span><span class="brand-name">WEIRD WORLD NEWS</span><span class="brand-tag">The wonderfully unusual</span></span>
+      </a>
+      <span class="live">● Curious by nature</span>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">Beyond the ordinary</div>
+      <h1>The world is <span>weirder</span> than you think.</h1>
+      <p class="intro">Bizarre discoveries, strange science, extraordinary people and curious events — collected from publishers around the world.</p>
+    </section>
+    <div class="toolbar">
+      <div class="search-wrap"><input id="search" type="search" placeholder="Search strange stories…" autocomplete="off" aria-label="Search stories"></div>
+      <div class="count" id="count" aria-live="polite">Loading stories…</div>
+    </div>
+    <nav class="chips" id="filters" aria-label="Filter by publisher"></nav>
+    <div class="section-head"><h2 id="section-title">Freshly strange</h2><p id="updated">Checking the latest feeds</p></div>
+    <main class="grid" id="stories" aria-live="polite">
+      <div class="state"><strong>Gathering the unusual…</strong>Finding curious stories from around the world.</div>
+    </main>
+    <footer>
+      <span>Independent news discovery. Stories belong to their original publishers.</span>
+      <span>Read the full story at its source · <a href="https://github.com/" target="_blank" rel="noopener">Powered by GitHub</a></span>
+    </footer>
+  </div>
 <script>
-var items=[],src="All";
-function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
-function render(){
-  var q=document.getElementById("q").value.toLowerCase();
-  var out=items.filter(function(i){return (src=="All"||i.source==src)&&(i.title+i.snippet).toLowerCase().indexOf(q)>-1});
-  document.getElementById("list").innerHTML=out.map(function(i){
-    var d=i.date?new Date(i.date).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}):"";
-    return '<a class="card" href="'+esc(i.link)+'" target="_blank" rel="noopener"><div class="t">'+esc(i.title)+'</div>'+(i.snippet?'<div class="s">'+esc(i.snippet)+'</div>':'')+'<div class="m">'+esc(i.source)+(d?' · '+d:'')+'</div></a>';
-  }).join("")||'<p class="s">No stories match.</p>';
-}
-function chips(){
-  var names=["All"].concat(items.map(function(i){return i.source}).filter(function(v,i,a){return a.indexOf(v)==i}));
-  var c=document.getElementById("chips");c.innerHTML="";
-  names.forEach(function(n){var b=document.createElement("button");b.className="chip"+(n==src?" on":"");b.textContent=n;b.onclick=function(){src=n;chips();render()};c.appendChild(b)});
-}
-document.getElementById("q").oninput=render;
-fetch("news.json").then(function(r){return r.json()}).then(function(d){
-  items=d.items;document.getElementById("upd").textContent="Updated "+new Date(d.updated).toLocaleString();chips();render();
-}).catch(function(){document.getElementById("upd").textContent="No news yet. Run fetch-news.mjs first."});
+(() => {
+  const list = document.getElementById("stories");
+  const search = document.getElementById("search");
+  const filters = document.getElementById("filters");
+  const count = document.getElementById("count");
+  const updated = document.getElementById("updated");
+  let items = [];
+  let source = "All";
+
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const safeUrl = value => {
+    try { const u = new URL(value); return ["https:","http:"].includes(u.protocol) ? u.href : ""; }
+    catch { return ""; }
+  };
+  const niceDate = value => {
+    if (!value) return "";
+    const d = new Date(value);
+    return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"});
+  };
+
+  function filtered() {
+    const q = search.value.trim().toLowerCase();
+    return items.filter(item => (source === "All" || item.source === source) &&
+      `${item.title} ${item.snippet} ${item.category || ""}`.toLowerCase().includes(q));
+  }
+  function renderFilters() {
+    const names = ["All", ...new Set(items.map(i => i.source).filter(Boolean))];
+    filters.innerHTML = names.map(name =>
+      `<button class="chip ${name === source ? "active" : ""}" type="button" data-source="${esc(name)}">${esc(name)}</button>`
+    ).join("");
+  }
+  function render() {
+    const shown = filtered();
+    count.textContent = `${shown.length} ${shown.length === 1 ? "story" : "stories"}`;
+    if (!shown.length) {
+      list.innerHTML = `<div class="state"><strong>No strange stories found.</strong>Try another search or publisher filter.</div>`;
+      return;
+    }
+    list.innerHTML = shown.map(item => {
+      const link = safeUrl(item.link);
+      const image = safeUrl(item.image);
+      const media = image
+        ? `<img class="thumb" src="${esc(image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;thumb-placeholder&quot; aria-hidden=&quot;true&quot;>✳</div>'">`
+        : `<div class="thumb-placeholder" aria-hidden="true">✳</div>`;
+      const title = esc(item.title);
+      const snippet = esc(item.snippet || "Open the original publisher for the full story.");
+      const content = `${media}<div class="card-body"><div class="meta"><span>${esc(item.source || "News source")}</span><span class="date">${esc(niceDate(item.date))}</span></div><h3>${title}</h3><p class="snippet">${snippet}</p><span class="read">Read original story ↗</span></div>`;
+      return link ? `<a class="card" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${content}</a>` : `<article class="card">${content}</article>`;
+    }).join("");
+  }
+  filters.addEventListener("click", event => {
+    const button = event.target.closest("button[data-source]");
+    if (!button) return;
+    source = button.dataset.source;
+    renderFilters(); render();
+  });
+  search.addEventListener("input", render);
+
+  fetch("./news.json?cache=" + Date.now(), {cache:"no-store"})
+    .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
+    .then(data => {
+      items = Array.isArray(data.items) ? data.items : [];
+      items.sort((a,b) => new Date(b.date || 0) - new Date(a.date || 0));
+      updated.textContent = data.updated ? `Updated ${niceDate(data.updated)}` : "Latest stories";
+      renderFilters(); render();
+    })
+    .catch(error => {
+      console.error("Could not load news.json:", error);
+      count.textContent = "News feed unavailable";
+      updated.textContent = "Could not refresh stories";
+      list.innerHTML = `<div class="state"><strong>The news desk is temporarily quiet.</strong>We couldn't load news.json. Run the GitHub Actions workflow and make sure it creates the file in the repository root.</div>`;
+    });
+})();
 </script>
 </body>
 </html>
