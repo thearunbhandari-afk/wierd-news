@@ -1,180 +1,625 @@
 {
- "updated": "2026-12-17T18:34:34.977Z",
- "items": [
-  {
-   "title": "Overdue book returned to Maine library after nearly 20 years",
-   "link": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg\"> A public li…",
-   "date": "2026-12-17T17:59:17.000Z"
-  },
-  {
-   "title": "Watch: Loose horse leads Texas police on early morning chase",
-   "link": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1921797529118/2026/i/17975293021399/v1.5/Loose-horse-leads-Texas-police-on-early-morning-chase.jpg\"> Police in Texas re…",
-   "date": "2026-12-17T17:42:10.000Z"
-  },
-  {
-   "title": "New Jersey man collects 7,009 different Pez dispensers",
-   "link": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2921797522161/2026/i/17975223263900/v1.5/New-Jersey-man-collects-7009-different-Pez-dispensers.jpg\"> The New Jersey man…",
-   "date": "2026-12-17T15:45:54.000Z"
-  },
-  {
-   "title": "Loose bull leads to impromptu rodeo in Massachusetts town",
-   "link": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1081797519480/2026/i/17975198912845/v1.5/Loose-bull-leads-to-impromptu-rodeo-in-Massachusetts-town.jpg\"> Police in Mass…",
-   "date": "2026-12-17T15:05:55.000Z"
-  },
-  {
-   "title": "Odd 2026: The 10 oddest Guinness World Records of the year",
-   "link": "https://www.upi.com/Odd_News/2026/12/17/odd-2026-oddest-guinness-world-records-of-the-year/9961797448158/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9961797448158/2026/i/17974503427858/v1.5/Odd-2026-The-10-oddest-Guinness-World-Records-of-the-year.jpg\"> The oddest Gui…",
-   "date": "2026-12-17T14:25:37.000Z"
-  },
-  {
-   "title": "Watch: Moose fight interrupted by Christmas light entanglement",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2951797442465/2026/i/17974426519534/v1.5/Moose-fight-interrupted-by-Christmas-light-entanglement.jpg\"> A tussle between…",
-   "date": "2026-12-16T17:38:07.000Z"
-  },
-  {
-   "title": "Man's anniversary numbers earn him a $50,000 lottery prize",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/lotto-maryland-lottery-anniversary-numbers/4311797441979/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jp…",
-   "date": "2026-12-16T17:28:01.000Z"
-  },
-  {
-   "title": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/loose-ram-middlesex-county-new-jersey/1401797437556/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1401797437556/2026/i/17974377713557/v1.5/Runaway-ram-on-the-lam-visits-New-Jersey-Turnpike.jpg\"> A ram on the lam for w…",
-   "date": "2026-12-16T16:17:07.000Z"
-  },
-  {
-   "title": "Watch: Seattle woman boasts collection of 12,209 rubber ducks",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6281797436916/2026/i/17974370659980/v1.5/Seattle-woman-boasts-collection-of-12209-rubber-ducks.jpg\"> The Seattle woman …",
-   "date": "2026-12-16T16:04:55.000Z"
-  },
-  {
-   "title": "Watch: Manatee showing signs of cold stress rescued in Georgia",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/manatee-rescue-savannah-georgia/8741797429389/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8741797429389/2026/i/17974295335996/v1.5/Manatee-showing-signs-of-cold-stress-rescued-in-Georgia.jpg\"> Wildlife officia…",
-   "date": "2026-12-16T13:59:29.000Z"
-  },
-  {
-   "title": "Watch: Firefighters rescue woman and her dog from frozen pond",
-   "link": "https://www.upi.com/Odd_News/2026/12/16/aurora-colorado-frozen-pond-woman-dog/8231797428385/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8231797428385/2026/i/17974287197631/v1.5/Firefighters-rescue-woman-and-her-dog-from-frozen-pond.jpg\"> Firefighters in C…",
-   "date": "2026-12-16T13:45:45.000Z"
-  },
-  {
-   "title": "Watch: Red fox makes rare visit to New York's Upper West Side",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/red-fox-manhattan-upper-west-side-rare/1771797351290/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1771797351290/2026/i/17973518003102/v1.5/Red-fox-makes-rare-visit-to-New-Yorks-Upper-West-Side.jpg\"> Multiple New Yorke…",
-   "date": "2026-12-15T16:24:05.000Z"
-  },
-  {
-   "title": "Michigan man with 'time to kill' wins $500,000 lottery prize",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5931797350621/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Michigan-man-with-time-to-kill-wins-500000-lottery-prize.j…",
-   "date": "2026-12-15T16:05:36.000Z"
-  },
-  {
-   "title": "Look: Chinese water deer fished out of reservoir hole in England",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/rspca-chinese-water-deer-reservoir-hole/2361797346222/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2361797346222/2026/i/17973463905000/v1.5/Chinese-water-deer-fished-out-of-reservoir-hole-in-England.jpg\"> Animal rescue…",
-   "date": "2026-12-15T14:55:34.000Z"
-  },
-  {
-   "title": "British man breaks pushup world record at the age of 98",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/guinness-world-records-oldest-person-25-pushups/9191797345457/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9191797345457/2026/i/17973457634822/v1.5/British-man-breaks-pushup-world-record-at-the-age-of-98.jpg\"> A 98-year-old Br…",
-   "date": "2026-12-15T14:43:08.000Z"
-  },
-  {
-   "title": "Watch: Wolf escapes enclosure at zoo in Japan",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/japan-tama-zoological-park-wolf-escape/6581797343126/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6581797343126/2026/i/17973433399192/v1.5/Wolf-escapes-enclosure-at-zoo-in-Japan.jpg\"> A Japanese zoo confirmed a wolf e…",
-   "date": "2026-12-15T14:02:56.000Z"
-  },
-  {
-   "title": "Watch: First-ever Ikea Marathon held inside London store",
-   "link": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2751797342235/2026/i/17973425685328/v1.5/First-ever-Ikea-Marathon-held-inside-London-store.jpg\"> A total 120 runners ra…",
-   "date": "2026-12-15T13:48:05.000Z"
-  },
-  {
-   "title": "Watch: Washington deputy wrangles loose cows in the road",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/loose-cows-grays-harbor/8541797274331/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8541797274331/2026/i/17972743982394/v1.5/Washington-deputy-wrangles-loose-cows-in-the-road.jpg\"> A Washington sheriff's…",
-   "date": "2026-12-14T18:54:28.000Z"
-  },
-  {
-   "title": "Hotel room number earns Md. man a $50,000 lottery prize",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/lotto-Maryland-Lottery-hotel-room-number-pick-4/4341797273308/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg\">…",
-   "date": "2026-12-14T18:36:31.000Z"
-  },
-  {
-   "title": "Watch: Police rescue dog struggling to swim in frigid New Jersey water",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/toms-river-dog-cold-water-rescue/9281797272405/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9281797272405/2026/i/17972724981340/v1.5/Police-rescue-dog-struggling-to-swim-in-frigid-New-Jersey-water.jpg\"> A New Je…",
-   "date": "2026-12-14T18:22:06.000Z"
-  },
-  {
-   "title": "Watch: British family sits down to eat 52-year-old Christmas pudding",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/52-year-old-christmas-pudding/2011797271837/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2011797271837/2026/i/17972719901512/v1.5/British-family-sits-down-to-eat-52-year-old-Christmas-pudding.jpg\"> A British …",
-   "date": "2026-12-14T18:14:04.000Z"
-  },
-  {
-   "title": "Watch: Idaho man performs 61 juggling tricks in 60 seconds",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/guinness-world-records-david-rush-juggling-tricks/7141797266950/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7141797266950/2026/i/17972672345255/v1.5/Idaho-man-performs-61-juggling-tricks-in-60-seconds.jpg\"> The Idaho man who ho…",
-   "date": "2026-12-14T16:54:55.000Z"
-  },
-  {
-   "title": "Look: African serval on the loose captured in Nova Scotia",
-   "link": "https://www.upi.com/Odd_News/2026/12/14/canada-nova-scotia-serval-captured/6321797266264/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6321797266264/2026/i/17972665318016/v1.5/African-serval-on-the-loose-captured-in-Nova-Scotia.jpg\"> An African serval ca…",
-   "date": "2026-12-14T16:42:28.000Z"
-  },
-  {
-   "title": "Look: California man's 8.7-inch arm hair is the longest in the world",
-   "link": "https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2271797012133/2026/i/17970122544645/v1.5/California-mans-87-inch-arm-hair-is-the-longest-in-the-world.jpg\"> A Californi…",
-   "date": "2026-12-11T18:05:12.000Z"
-  },
-  {
-   "title": "Look: 'Slow reader' returns book to Mass. library after 43 years",
-   "link": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/",
-   "source": "UPI Odd News",
-   "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5591797011111/2026/i/17970112351702/v1.5/Slow-reader-returns-book-to-Mass-library-after-43-years.jpg\"> A book was retur…",
-   "date": "2026-12-11T17:47:31.000Z"
-  }
- ]
+  "updated": "2026-12-17T21:47:20.974Z",
+  "total": 68,
+  "sources": [
+    "Phys.org",
+    "UPI · Odd News",
+    "ScienceDaily · Strange & Offbeat",
+    "BBC · Science & Environment",
+    "Google News · Bizarre stories"
+  ],
+  "items": [
+    {
+      "title": "A blueprint for efficient organic glow-in-the-dark materials",
+      "link": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In emergency situations, glow-in-the-dark signs might just save your life, illuminating safe escape routes. These, currently, are usually made with inorganic glow-in-the-dark paints containing rare earth elements, often mined and extracted at high expense and ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-blueprint-for-effici.jpg",
+      "date": "2026-12-17T21:40:06.000Z"
+    },
+    {
+      "title": "Algal lineage offers rare glimpse into the evolution of photosynthetic organelles",
+      "link": "https://phys.org/news/2026-12-algal-lineage-rare-glimpse-evolution.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "The evolutionary history of plastids, the cellular compartments that allow plants and eukaryotic algae to perform photosynthesis, involves many endosymbiotic events between various algae and their hosts. Symbiosis is the living together of two (or more) differ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-identified-algal.jpg",
+      "date": "2026-12-17T21:20:03.000Z"
+    },
+    {
+      "title": "Huge variation in impact of record-breaking heat across England and Wales",
+      "link": "https://phys.org/news/2026-12-huge-variation-impact-england-wales.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A newly published study estimated that almost 6,000 deaths across England and Wales were linked to the record-breaking heat recorded in 2026, with modeling suggesting major variations in heat-related deaths between regions and age groups.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/huge-variation-in-impa.jpg",
+      "date": "2026-12-17T21:00:08.000Z"
+    },
+    {
+      "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
+      "link": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bromacker-early-tetrap-1.jpg",
+      "date": "2026-12-17T20:50:02.000Z"
+    },
+    {
+      "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
+      "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light im",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg",
+      "date": "2026-12-17T20:40:06.000Z"
+    },
+    {
+      "title": "New benchmark pits leading long-read RNA sequencing technologies against one another",
+      "link": "https://phys.org/news/2026-12-benchmark-pits-rna-sequencing-technologies.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Australian researchers have pitted the world's leading \"long-read\" RNA sequencing platforms against each other for the first time, revealing that each carries its own blind spots. Researchers at the Olivia Newton-John Cancer Research Institute (ONJCRI) and WEH",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rna-sequencing.jpg",
+      "date": "2026-12-17T20:20:10.000Z"
+    },
+    {
+      "title": "A Tongan tale of stones hurled at a giant bird leads scientists to signs of past tsunamis",
+      "link": "https://phys.org/news/2026-12-tongan-tale-stones-hurled-giant.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In one Tongan mythological story, carried through generations by oral tradition, a bird bigger than a house flees the island of 'Eua with the demigod Maui Kisikisi and his father in pursuit. The two hurl stones at the bird, scattering them along the shores of ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-tongan-tale-of-a-gia.jpg",
+      "date": "2026-12-17T19:40:13.000Z"
+    },
+    {
+      "title": "Largest aerial penguin survey yet photographs hundreds of Antarctic colonies",
+      "link": "https://phys.org/news/2026-12-largest-aerial-penguin-survey-hundreds.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Scientists from the British Antarctic Survey (BAS) have completed the largest aerial survey of penguins ever undertaken, capturing unprecedented images of hundreds of colonies across the Antarctic Peninsula. Using a high-resolution camera mounted on a BAS airc",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-aerial-view-of-a-pe.jpg",
+      "date": "2026-12-17T19:30:01.000Z"
+    },
+    {
+      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
+      "link": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gpu-accelerated-3d-sim.jpg",
+      "date": "2026-12-17T19:20:04.000Z"
+    },
+    {
+      "title": "Overdue book returned to Maine library after nearly 20 years",
+      "link": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg\"> A public library in Maine said there will be no late fees levied against the patron who recently returned a boo",
+      "image": "https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg",
+      "date": "2026-12-17T17:59:17.000Z"
+    },
+    {
+      "title": "Watch: Loose horse leads Texas police on early morning chase",
+      "link": "https://www.upi.com/Odd_News/2026/12/17/plano-texas-loose-horse/1921797529118/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1921797529118/2026/i/17975293021399/v1.5/Loose-horse-leads-Texas-police-on-early-morning-chase.jpg\"> Police in Texas responded to an early morning call involving an escaped horse that found its way into an intersection.",
+      "image": "https://cdnph.upi.com/ph/st/th/1921797529118/2026/i/17975293021399/v1.5/Loose-horse-leads-Texas-police-on-early-morning-chase.jpg",
+      "date": "2026-12-17T17:42:10.000Z"
+    },
+    {
+      "title": "New Jersey man collects 7,009 different Pez dispensers",
+      "link": "https://www.upi.com/Odd_News/2026/12/17/guinness-world-records-pez-dispensers/2921797522161/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2921797522161/2026/i/17975223263900/v1.5/New-Jersey-man-collects-7009-different-Pez-dispensers.jpg\"> The New Jersey man with the world's largest collection of Pez candy dispensers has grown his collection to 7,009 piece",
+      "image": "https://cdnph.upi.com/ph/st/th/2921797522161/2026/i/17975223263900/v1.5/New-Jersey-man-collects-7009-different-Pez-dispensers.jpg",
+      "date": "2026-12-17T15:45:54.000Z"
+    },
+    {
+      "title": "Loose bull leads to impromptu rodeo in Massachusetts town",
+      "link": "https://www.upi.com/Odd_News/2026/12/17/loose-bull-rochester-massachusetts/1081797519480/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1081797519480/2026/i/17975198912845/v1.5/Loose-bull-leads-to-impromptu-rodeo-in-Massachusetts-town.jpg\"> Police in Massachusetts attempted to wrangle a loose bull and quickly learned \"watching five seasons of 'Yellowsto",
+      "image": "https://cdnph.upi.com/ph/st/th/1081797519480/2026/i/17975198912845/v1.5/Loose-bull-leads-to-impromptu-rodeo-in-Massachusetts-town.jpg",
+      "date": "2026-12-17T15:05:55.000Z"
+    },
+    {
+      "title": "Odd 2026: The 10 oddest Guinness World Records of the year",
+      "link": "https://www.upi.com/Odd_News/2026/12/17/odd-2026-oddest-guinness-world-records-of-the-year/9961797448158/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9961797448158/2026/i/17974503427858/v1.5/Odd-2026-The-10-oddest-Guinness-World-Records-of-the-year.jpg\"> The oddest Guinness World Records of 2026 include a motorized shoe, human foosball, a driving goldfish, a dexterou",
+      "image": "https://cdnph.upi.com/ph/st/th/9961797448158/2026/i/17974503427858/v1.5/Odd-2026-The-10-oddest-Guinness-World-Records-of-the-year.jpg",
+      "date": "2026-12-17T14:25:37.000Z"
+    },
+    {
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes driv",
+      "image": "",
+      "date": "2026-12-17T11:43:09.000Z"
+    },
+    {
+      "title": "2026 will be UK's hottest year on record",
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+      "date": "2026-12-17T07:12:25.000Z"
+    },
+    {
+      "title": "Watch: Moose fight interrupted by Christmas light entanglement",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2951797442465/2026/i/17974426519534/v1.5/Moose-fight-interrupted-by-Christmas-light-entanglement.jpg\"> A tussle between two bull moose in an Alaska family's yard came to a temporary halt when one of the animals got tang",
+      "image": "https://cdnph.upi.com/ph/st/th/2951797442465/2026/i/17974426519534/v1.5/Moose-fight-interrupted-by-Christmas-light-entanglement.jpg",
+      "date": "2026-12-16T17:38:07.000Z"
+    },
+    {
+      "title": "Man's anniversary numbers earn him a $50,000 lottery prize",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/lotto-maryland-lottery-anniversary-numbers/4311797441979/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg\"> A Maryland man used his wedding anniversary date as lottery numbers and ended up winning $50,000",
+      "image": "https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg",
+      "date": "2026-12-16T17:28:01.000Z"
+    },
+    {
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+      "date": "2026-12-16T16:45:38.000Z"
+    },
+    {
+      "title": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/loose-ram-middlesex-county-new-jersey/1401797437556/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1401797437556/2026/i/17974377713557/v1.5/Runaway-ram-on-the-lam-visits-New-Jersey-Turnpike.jpg\"> A ram on the lam for weeks in New Jersey was caught on camera when he paid a visit to a New Jersey Turnpike off-ramp in Mi",
+      "image": "https://cdnph.upi.com/ph/st/th/1401797437556/2026/i/17974377713557/v1.5/Runaway-ram-on-the-lam-visits-New-Jersey-Turnpike.jpg",
+      "date": "2026-12-16T16:17:07.000Z"
+    },
+    {
+      "title": "Galaxy discovery casts light on how stars form",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+      "date": "2026-12-16T16:10:04.000Z"
+    },
+    {
+      "title": "Watch: Seattle woman boasts collection of 12,209 rubber ducks",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6281797436916/2026/i/17974370659980/v1.5/Seattle-woman-boasts-collection-of-12209-rubber-ducks.jpg\"> The Seattle woman who has held the Guinness World Record for the largest collection of rubber ducks since 2003 has gro",
+      "image": "https://cdnph.upi.com/ph/st/th/6281797436916/2026/i/17974370659980/v1.5/Seattle-woman-boasts-collection-of-12209-rubber-ducks.jpg",
+      "date": "2026-12-16T16:04:55.000Z"
+    },
+    {
+      "title": "Watch: Manatee showing signs of cold stress rescued in Georgia",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/manatee-rescue-savannah-georgia/8741797429389/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8741797429389/2026/i/17974295335996/v1.5/Manatee-showing-signs-of-cold-stress-rescued-in-Georgia.jpg\"> Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up ",
+      "image": "https://cdnph.upi.com/ph/st/th/8741797429389/2026/i/17974295335996/v1.5/Manatee-showing-signs-of-cold-stress-rescued-in-Georgia.jpg",
+      "date": "2026-12-16T13:59:29.000Z"
+    },
+    {
+      "title": "Watch: Firefighters rescue woman and her dog from frozen pond",
+      "link": "https://www.upi.com/Odd_News/2026/12/16/aurora-colorado-frozen-pond-woman-dog/8231797428385/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8231797428385/2026/i/17974287197631/v1.5/Firefighters-rescue-woman-and-her-dog-from-frozen-pond.jpg\"> Firefighters in Colorado ended up conducting a double rescue when a dog fell through the ice on a frozen pond, and it",
+      "image": "https://cdnph.upi.com/ph/st/th/8231797428385/2026/i/17974287197631/v1.5/Firefighters-rescue-woman-and-her-dog-from-frozen-pond.jpg",
+      "date": "2026-12-16T13:45:45.000Z"
+    },
+    {
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early h",
+      "image": "",
+      "date": "2026-12-16T12:38:32.000Z"
+    },
+    {
+      "title": "Watch: Red fox makes rare visit to New York's Upper West Side",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/red-fox-manhattan-upper-west-side-rare/1771797351290/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1771797351290/2026/i/17973518003102/v1.5/Red-fox-makes-rare-visit-to-New-Yorks-Upper-West-Side.jpg\"> Multiple New Yorkers have reported rare encounters with a red fox in Manhattan, including two sightings that were caug",
+      "image": "https://cdnph.upi.com/ph/st/th/1771797351290/2026/i/17973518003102/v1.5/Red-fox-makes-rare-visit-to-New-Yorks-Upper-West-Side.jpg",
+      "date": "2026-12-15T16:24:05.000Z"
+    },
+    {
+      "title": "Michigan man with 'time to kill' wins $500,000 lottery prize",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5931797350621/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Michigan-man-with-time-to-kill-wins-500000-lottery-prize.jpg\"> A Michigan man who \"had some time to kill\" before picking up his son ended up winning a $500,00",
+      "image": "https://cdnph.upi.com/ph/st/th/5931797350621/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Michigan-man-with-time-to-kill-wins-500000-lottery-prize.jpg",
+      "date": "2026-12-15T16:05:36.000Z"
+    },
+    {
+      "title": "Look: Chinese water deer fished out of reservoir hole in England",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/rspca-chinese-water-deer-reservoir-hole/2361797346222/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2361797346222/2026/i/17973463905000/v1.5/Chinese-water-deer-fished-out-of-reservoir-hole-in-England.jpg\"> Animal rescuers and firefighters in Britain teamed up to rescue a Chinese water deer trapped in a reservoir hole ",
+      "image": "https://cdnph.upi.com/ph/st/th/2361797346222/2026/i/17973463905000/v1.5/Chinese-water-deer-fished-out-of-reservoir-hole-in-England.jpg",
+      "date": "2026-12-15T14:55:34.000Z"
+    },
+    {
+      "title": "British man breaks pushup world record at the age of 98",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/guinness-world-records-oldest-person-25-pushups/9191797345457/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9191797345457/2026/i/17973457634822/v1.5/British-man-breaks-pushup-world-record-at-the-age-of-98.jpg\"> A 98-year-old British man whose daily fitness routine went viral now holds the Guinness World Record for the oldest ",
+      "image": "https://cdnph.upi.com/ph/st/th/9191797345457/2026/i/17973457634822/v1.5/British-man-breaks-pushup-world-record-at-the-age-of-98.jpg",
+      "date": "2026-12-15T14:43:08.000Z"
+    },
+    {
+      "title": "Watch: Wolf escapes enclosure at zoo in Japan",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/japan-tama-zoological-park-wolf-escape/6581797343126/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6581797343126/2026/i/17973433399192/v1.5/Wolf-escapes-enclosure-at-zoo-in-Japan.jpg\"> A Japanese zoo confirmed a wolf escaped from its enclosure on Tuesday, marking the facility's second wolf escape in the past year.",
+      "image": "https://cdnph.upi.com/ph/st/th/6581797343126/2026/i/17973433399192/v1.5/Wolf-escapes-enclosure-at-zoo-in-Japan.jpg",
+      "date": "2026-12-15T14:02:56.000Z"
+    },
+    {
+      "title": "Watch: First-ever Ikea Marathon held inside London store",
+      "link": "https://www.upi.com/Odd_News/2026/12/15/ikea-marathon-london/2751797342235/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2751797342235/2026/i/17973425685328/v1.5/First-ever-Ikea-Marathon-held-inside-London-store.jpg\"> A total 120 runners ran a full 26.2-mile marathon in an unusual setting -- the inside of an Ikea store in London.",
+      "image": "https://cdnph.upi.com/ph/st/th/2751797342235/2026/i/17973425685328/v1.5/First-ever-Ikea-Marathon-held-inside-London-store.jpg",
+      "date": "2026-12-15T13:48:05.000Z"
+    },
+    {
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil ev",
+      "image": "",
+      "date": "2026-12-15T12:52:46.000Z"
+    },
+    {
+      "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D s",
+      "image": "",
+      "date": "2026-12-15T12:27:29.000Z"
+    },
+    {
+      "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a ",
+      "image": "",
+      "date": "2026-12-15T03:49:38.000Z"
+    },
+    {
+      "title": "Watch: Washington deputy wrangles loose cows in the road",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/loose-cows-grays-harbor/8541797274331/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8541797274331/2026/i/17972743982394/v1.5/Washington-deputy-wrangles-loose-cows-in-the-road.jpg\"> A Washington sheriff's deputy put his cowboy skills to the test when a herd of escaped cows wandered into a road -- and on",
+      "image": "https://cdnph.upi.com/ph/st/th/8541797274331/2026/i/17972743982394/v1.5/Washington-deputy-wrangles-loose-cows-in-the-road.jpg",
+      "date": "2026-12-14T18:54:28.000Z"
+    },
+    {
+      "title": "Hotel room number earns Md. man a $50,000 lottery prize",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/lotto-Maryland-Lottery-hotel-room-number-pick-4/4341797273308/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg\"> A Maryland man scored a $50,000 prize from a Pick 4 lottery drawing when he used his wife's hotel r",
+      "image": "https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg",
+      "date": "2026-12-14T18:36:31.000Z"
+    },
+    {
+      "title": "Watch: Police rescue dog struggling to swim in frigid New Jersey water",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/toms-river-dog-cold-water-rescue/9281797272405/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9281797272405/2026/i/17972724981340/v1.5/Police-rescue-dog-struggling-to-swim-in-frigid-New-Jersey-water.jpg\"> A New Jersey police officer waded out into frigid waters to rescue a 100-pound dog struggling to stay afloat",
+      "image": "https://cdnph.upi.com/ph/st/th/9281797272405/2026/i/17972724981340/v1.5/Police-rescue-dog-struggling-to-swim-in-frigid-New-Jersey-water.jpg",
+      "date": "2026-12-14T18:22:06.000Z"
+    },
+    {
+      "title": "Watch: British family sits down to eat 52-year-old Christmas pudding",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/52-year-old-christmas-pudding/2011797271837/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2011797271837/2026/i/17972719901512/v1.5/British-family-sits-down-to-eat-52-year-old-Christmas-pudding.jpg\"> A British man willfully destroyed a unique heirloom when he gathered his family to eat a Christmas pudding his",
+      "image": "https://cdnph.upi.com/ph/st/th/2011797271837/2026/i/17972719901512/v1.5/British-family-sits-down-to-eat-52-year-old-Christmas-pudding.jpg",
+      "date": "2026-12-14T18:14:04.000Z"
+    },
+    {
+      "title": "Watch: Idaho man performs 61 juggling tricks in 60 seconds",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/guinness-world-records-david-rush-juggling-tricks/7141797266950/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7141797266950/2026/i/17972672345255/v1.5/Idaho-man-performs-61-juggling-tricks-in-60-seconds.jpg\"> The Idaho man who holds the most concurrent Guinness World Records titles performed 61 juggling tricks in 60 seconds to ",
+      "image": "https://cdnph.upi.com/ph/st/th/7141797266950/2026/i/17972672345255/v1.5/Idaho-man-performs-61-juggling-tricks-in-60-seconds.jpg",
+      "date": "2026-12-14T16:54:55.000Z"
+    },
+    {
+      "title": "Look: African serval on the loose captured in Nova Scotia",
+      "link": "https://www.upi.com/Odd_News/2026/12/14/canada-nova-scotia-serval-captured/6321797266264/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6321797266264/2026/i/17972665318016/v1.5/African-serval-on-the-loose-captured-in-Nova-Scotia.jpg\"> An African serval cat on the loose for several days in Nova Scotia has been safely captured, provincial wildlife authori",
+      "image": "https://cdnph.upi.com/ph/st/th/6321797266264/2026/i/17972665318016/v1.5/African-serval-on-the-loose-captured-in-Nova-Scotia.jpg",
+      "date": "2026-12-14T16:42:28.000Z"
+    },
+    {
+      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their",
+      "image": "",
+      "date": "2026-12-14T10:57:00.000Z"
+    },
+    {
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imagin",
+      "image": "",
+      "date": "2026-12-13T13:13:20.000Z"
+    },
+    {
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptile",
+      "image": "",
+      "date": "2026-12-13T05:47:04.000Z"
+    },
+    {
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important i",
+      "image": "",
+      "date": "2026-12-13T00:55:40.000Z"
+    },
+    {
+      "title": "Look: California man's 8.7-inch arm hair is the longest in the world",
+      "link": "https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2271797012133/2026/i/17970122544645/v1.5/California-mans-87-inch-arm-hair-is-the-longest-in-the-world.jpg\"> A California man earned an unusual Guinness World Records title when one of his arm hairs was measured at a len",
+      "image": "https://cdnph.upi.com/ph/st/th/2271797012133/2026/i/17970122544645/v1.5/California-mans-87-inch-arm-hair-is-the-longest-in-the-world.jpg",
+      "date": "2026-12-11T18:05:12.000Z"
+    },
+    {
+      "title": "Look: 'Slow reader' returns book to Mass. library after 43 years",
+      "link": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5591797011111/2026/i/17970112351702/v1.5/Slow-reader-returns-book-to-Mass-library-after-43-years.jpg\"> A book was returned to a Massachusetts library 43 years past its due date, along with a note explaining the borrower",
+      "image": "https://cdnph.upi.com/ph/st/th/5591797011111/2026/i/17970112351702/v1.5/Slow-reader-returns-book-to-Mass-library-after-43-years.jpg",
+      "date": "2026-12-11T17:47:31.000Z"
+    },
+    {
+      "title": "Astronomers discover the first known “disappearing planet”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
+      "image": "",
+      "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings s",
+      "image": "",
+      "date": "2026-12-09T11:45:25.000Z"
+    },
+    {
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the b",
+      "image": "",
+      "date": "2026-12-09T04:22:14.000Z"
+    },
+    {
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the tr",
+      "image": "",
+      "date": "2026-12-05T16:49:51.000Z"
+    },
+    {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, ",
+      "image": "",
+      "date": "2026-12-04T17:53:21.000Z"
+    },
+    {
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the",
+      "image": "",
+      "date": "2026-12-04T04:21:49.000Z"
+    },
+    {
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others pe",
+      "image": "",
+      "date": "2026-12-03T14:58:39.000Z"
+    },
+    {
+      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photogr",
+      "image": "",
+      "date": "2026-12-02T12:58:22.000Z"
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with ",
+      "image": "",
+      "date": "2026-12-02T11:57:59.000Z"
+    },
+    {
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and",
+      "image": "",
+      "date": "2026-12-01T12:42:15.000Z"
+    },
+    {
+      "title": "Scientists discover how Viagra may help stop cancer from spreading",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medica",
+      "image": "",
+      "date": "2026-12-01T10:21:03.000Z"
+    },
+    {
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have pl",
+      "image": "",
+      "date": "2026-12-01T01:32:12.000Z"
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, dem",
+      "image": "",
+      "date": "2026-12-01T00:06:49.000Z"
+    },
+    {
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball",
+      "image": "",
+      "date": "2026-11-30T02:03:01.000Z"
+    },
+    {
+      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds rou",
+      "image": "",
+      "date": "2026-11-29T03:18:11.000Z"
+    },
+    {
+      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises ques",
+      "image": "",
+      "date": "2026-11-27T01:05:56.000Z"
+    },
+    {
+      "title": "The surprising reason women seem better at multitasking than men",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected difference may help explain why women are widely perceived as bet",
+      "image": "",
+      "date": "2026-11-26T11:21:47.000Z"
+    },
+    {
+      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward ",
+      "image": "",
+      "date": "2026-11-26T11:06:15.000Z"
+    },
+    {
+      "title": "This 345-million-year-old fossil had scientists fooled for decades",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rath",
+      "image": "",
+      "date": "2026-11-26T10:46:17.000Z"
+    },
+    {
+      "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environment",
+      "image": "",
+      "date": "2026-11-26T02:42:37.000Z"
+    },
+    {
+      "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny ",
+      "image": "",
+      "date": "2026-11-25T02:29:38.000Z"
+    },
+    {
+      "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5",
+      "source": "Google News · Bizarre stories",
+      "category": "Curious stories",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
+      "image": "",
+      "date": "2026-11-22T08:00:00.000Z"
+    }
+  ]
 }
