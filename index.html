@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weird World News</title>
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1d1b18;--mute:#6f6a60;--acc:#e0531f;--line:#e6dfd2}
+@media (prefers-color-scheme:dark){:root{--bg:#16140f;--card:#211e17;--ink:#f3eee3;--mute:#a79f8e;--acc:#ff7a45;--line:#343024}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:26px;margin:4px 0 2px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 14px}
+input{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:99px;font-size:14px;white-space:nowrap;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;color:inherit;text-decoration:none}
+.t{font-weight:600;font-size:17px;line-height:1.35}
+.s{color:var(--mute);font-size:14px;margin-top:4px}
+.m{color:var(--acc);font-size:12px;margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
+.note{color:var(--mute);font-size:13px;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>🌍 Weird World News</h1>
+<p class="sub" id="upd">Loading…</p>
+<input id="q" placeholder="Search headlines">
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+<p class="note">Headlines link to the original publishers, who own the stories. Tap a card to read the full article at its source.</p>
+</main>
+<script>
+var items=[],src="All";
+function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+function render(){
+  var q=document.getElementById("q").value.toLowerCase();
+  var out=items.filter(function(i){return (src=="All"||i.source==src)&&(i.title+i.snippet).toLowerCase().indexOf(q)>-1});
+  document.getElementById("list").innerHTML=out.map(function(i){
+    var d=i.date?new Date(i.date).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}):"";
+    return '<a class="card" href="'+esc(i.link)+'" target="_blank" rel="noopener"><div class="t">'+esc(i.title)+'</div>'+(i.snippet?'<div class="s">'+esc(i.snippet)+'</div>':'')+'<div class="m">'+esc(i.source)+(d?' · '+d:'')+'</div></a>';
+  }).join("")||'<p class="s">No stories match.</p>';
+}
+function chips(){
+  var names=["All"].concat(items.map(function(i){return i.source}).filter(function(v,i,a){return a.indexOf(v)==i}));
+  var c=document.getElementById("chips");c.innerHTML="";
+  names.forEach(function(n){var b=document.createElement("button");b.className="chip"+(n==src?" on":"");b.textContent=n;b.onclick=function(){src=n;chips();render()};c.appendChild(b)});
+}
+document.getElementById("q").oninput=render;
+fetch("news.json").then(function(r){return r.json()}).then(function(d){
+  items=d.items;document.getElementById("upd").textContent="Updated "+new Date(d.updated).toLocaleString();chips();render();
+}).catch(function(){document.getElementById("upd").textContent="No news yet. Run fetch-news.mjs first."});
+</script>
+</body>
+</html>
