@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T13:00:39.694Z",
-  "total": 62,
+  "updated": "2026-12-18T15:45:44.972Z",
+  "total": 64,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
@@ -10,6 +10,69 @@
   ],
   "items": [
     {
+      "title": "Physics explains how breast tumors develop over years",
+      "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patie",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physics-explains-how-b.jpg",
+      "date": "2026-12-18T15:40:06.000Z"
+    },
+    {
+      "title": "Physicists discover a new way to control nuclear spins in silicon",
+      "link": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin tog",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg",
+      "date": "2026-12-18T14:40:06.000Z"
+    },
+    {
+      "title": "Look: Red fox making rare Manhattan visit captured by police",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/red-fox-captured-manhattan/9351797604037/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9351797604037/2026/i/17976042728538/v1.5/Red-fox-making-rare-Manhattan-visit-captured-by-police.jpg\"> A red fox repeatedly sighted wandering in New York's Manhattan borough this month has been captured and turned over t",
+      "image": "https://cdnph.upi.com/ph/st/th/9351797604037/2026/i/17976042728538/v1.5/Red-fox-making-rare-Manhattan-visit-captured-by-police.jpg",
+      "date": "2026-12-18T14:31:36.000Z"
+    },
+    {
+      "title": "One escaped capybara found, one still missing in Thailand",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg\"> A rescue organization in Thailand said one capybara on the loose since Wednesday has been found, while another rema",
+      "image": "https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg",
+      "date": "2026-12-18T14:08:23.000Z"
+    },
+    {
+      "title": "Watch: Sea lion hits California highway, lounges on outdoor couch",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg\"> A California sea lion visited a busy highway and lounged on an outdoor couch in a Brentwood yard before being take",
+      "image": "https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg",
+      "date": "2026-12-18T13:57:43.000Z"
+    },
+    {
+      "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
+      "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have deve",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sound-waves-and-millin.jpg",
+      "date": "2026-12-18T13:40:03.000Z"
+    },
+    {
+      "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could r",
+      "image": "",
+      "date": "2026-12-18T12:40:54.000Z"
+    },
+    {
       "title": "A hidden food shortage may limit young lobster survival",
       "link": "https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html",
       "source": "Phys.org",
@@ -17,6 +80,24 @@
       "snippet": "With more than 90% of U.S. lobster landings coming from the Gulf of Maine, the species is a vital cultural and economic resource for Maine and Atlantic Canada. The long-term health of American lobster populations is a growing priority for scientists, industry ",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-hidden-food-shortage-1.jpg",
       "date": "2026-12-18T12:40:02.000Z"
+    },
+    {
+      "title": "Ancient Romans may have loved this mysterious plant into extinction",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of",
+      "image": "",
+      "date": "2026-12-18T12:08:57.000Z"
+    },
+    {
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, wh",
+      "image": "",
+      "date": "2026-12-18T11:32:48.000Z"
     },
     {
       "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
@@ -28,13 +109,13 @@
       "date": "2026-12-18T11:00:01.000Z"
     },
     {
-      "title": "Some Twitch chats resemble Joyce's streams of consciousness",
-      "link": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Conversations in some live-stream chats exhibit a hidden statistical order similar to patterns previously observed in literary works employing the stream-of-consciousness technique. Polish theoretical physicists made this surprising discovery using multifracta",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/some-twitch-chats-rese.jpg",
-      "date": "2026-12-18T00:40:04.000Z"
+      "title": "This australian frog has a hidden color-shifting superpower",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+      "image": "",
+      "date": "2026-12-18T04:27:59.000Z"
     },
     {
       "title": "Overdue book returned to Maine library after nearly 20 years",
@@ -307,15 +388,6 @@
       "date": "2026-12-14T16:54:55.000Z"
     },
     {
-      "title": "Look: African serval on the loose captured in Nova Scotia",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/canada-nova-scotia-serval-captured/6321797266264/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6321797266264/2026/i/17972665318016/v1.5/African-serval-on-the-loose-captured-in-Nova-Scotia.jpg\"> An African serval cat on the loose for several days in Nova Scotia has been safely captured, provincial wildlife authori",
-      "image": "https://cdnph.upi.com/ph/st/th/6321797266264/2026/i/17972665318016/v1.5/African-serval-on-the-loose-captured-in-Nova-Scotia.jpg",
-      "date": "2026-12-14T16:42:28.000Z"
-    },
-    {
       "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -350,24 +422,6 @@
       "snippet": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important i",
       "image": "",
       "date": "2026-12-13T00:55:40.000Z"
-    },
-    {
-      "title": "Look: California man's 8.7-inch arm hair is the longest in the world",
-      "link": "https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2271797012133/2026/i/17970122544645/v1.5/California-mans-87-inch-arm-hair-is-the-longest-in-the-world.jpg\"> A California man earned an unusual Guinness World Records title when one of his arm hairs was measured at a len",
-      "image": "https://cdnph.upi.com/ph/st/th/2271797012133/2026/i/17970122544645/v1.5/California-mans-87-inch-arm-hair-is-the-longest-in-the-world.jpg",
-      "date": "2026-12-11T18:05:12.000Z"
-    },
-    {
-      "title": "Look: 'Slow reader' returns book to Mass. library after 43 years",
-      "link": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5591797011111/2026/i/17970112351702/v1.5/Slow-reader-returns-book-to-Mass-library-after-43-years.jpg\"> A book was returned to a Massachusetts library 43 years past its due date, along with a note explaining the borrower",
-      "image": "https://cdnph.upi.com/ph/st/th/5591797011111/2026/i/17970112351702/v1.5/Slow-reader-returns-book-to-Mass-library-after-43-years.jpg",
-      "date": "2026-12-11T17:47:31.000Z"
     },
     {
       "title": "Astronomers discover the first known “disappearing planet”",
@@ -514,24 +568,6 @@
       "date": "2026-11-27T01:05:56.000Z"
     },
     {
-      "title": "The surprising reason women seem better at multitasking than men",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045306.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Men and women appear to be similarly capable of multitasking, but men are more than twice as likely to ignore conversation while juggling multiple activities. Researchers believe this unexpected difference may help explain why women are widely perceived as bet",
-      "image": "",
-      "date": "2026-11-26T11:21:47.000Z"
-    },
-    {
-      "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward ",
-      "image": "",
-      "date": "2026-11-26T11:06:15.000Z"
-    },
-    {
       "title": "This 345-million-year-old fossil had scientists fooled for decades",
       "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -539,24 +575,6 @@
       "snippet": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rath",
       "image": "",
       "date": "2026-11-26T10:46:17.000Z"
-    },
-    {
-      "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free environment",
-      "image": "",
-      "date": "2026-11-26T02:42:37.000Z"
-    },
-    {
-      "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny ",
-      "image": "",
-      "date": "2026-11-25T02:29:38.000Z"
     },
     {
       "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
