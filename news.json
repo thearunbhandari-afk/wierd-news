@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T21:47:20.974Z",
-  "total": 68,
+  "updated": "2026-12-18T01:05:44.464Z",
+  "total": 66,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
@@ -9,6 +9,51 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Some Twitch chats resemble Joyce's streams of consciousness",
+      "link": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Conversations in some live-stream chats exhibit a hidden statistical order similar to patterns previously observed in literary works employing the stream-of-consciousness technique. Polish theoretical physicists made this surprising discovery using multifracta",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/some-twitch-chats-rese.jpg",
+      "date": "2026-12-18T00:40:04.000Z"
+    },
+    {
+      "title": "One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery",
+      "link": "https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to scienc",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/man-holds-shark.jpg",
+      "date": "2026-12-17T23:00:04.000Z"
+    },
+    {
+      "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+      "link": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "At some point in its history, our moon appears to have lost something: its volatiles. These light elements—like nitrogen, sulfur or zinc—vaporize or evaporate easily. They're fickle, even somewhat dramatic. Give them the chance to escape, and they will flee in",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/graphic-showing-the-ea.jpg",
+      "date": "2026-12-17T22:20:03.000Z"
+    },
+    {
+      "title": "Ancient Peruvians may have built a stone wall to protect against El Niño",
+      "link": "https://phys.org/news/2026-12-ancient-peruvians-built-stone-wall.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Las Salinas de Chao is an ancient ceremonial center on Peru's northern coast, occupied between 4,200 and 3,500 years ago. Its architectural features include large plazas, sunken circular courts and at least three large stone walls.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-peruvians-may.jpg",
+      "date": "2026-12-17T21:50:04.000Z"
+    },
+    {
+      "title": "A tiny worm deletes most of its own DNA—and we still don't know why",
+      "link": "https://phys.org/news/2026-12-tiny-worm-deletes-dna-dont.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers have found a worm that discards more than 60% of its genome during embryonic development, a process that, if understood, could inspire new tools for manipulating large sections of the genome.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-discover-a-27.jpg",
+      "date": "2026-12-17T21:50:01.000Z"
+    },
     {
       "title": "A blueprint for efficient organic glow-in-the-dark materials",
       "link": "https://phys.org/news/2026-12-blueprint-efficient-dark-materials.html",
@@ -26,69 +71,6 @@
       "snippet": "The evolutionary history of plastids, the cellular compartments that allow plants and eukaryotic algae to perform photosynthesis, involves many endosymbiotic events between various algae and their hosts. Symbiosis is the living together of two (or more) differ",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/newly-identified-algal.jpg",
       "date": "2026-12-17T21:20:03.000Z"
-    },
-    {
-      "title": "Huge variation in impact of record-breaking heat across England and Wales",
-      "link": "https://phys.org/news/2026-12-huge-variation-impact-england-wales.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A newly published study estimated that almost 6,000 deaths across England and Wales were linked to the record-breaking heat recorded in 2026, with modeling suggesting major variations in heat-related deaths between regions and age groups.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/huge-variation-in-impa.jpg",
-      "date": "2026-12-17T21:00:08.000Z"
-    },
-    {
-      "title": "Fossil burrow in Germany yields nearly complete tetrapod skeleton from 294 million years ago",
-      "link": "https://phys.org/news/2026-12-fossil-burrow-germany-yields-tetrapod.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "An extraordinary fossil discovery at the Bromacker fossil site in Thuringia offers new insights into the behavior of early tetrapods: the skeleton of an approximately one-meter-long Diadectes absitus was discovered in the fossilized fill of a burrow. The find ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bromacker-early-tetrap-1.jpg",
-      "date": "2026-12-17T20:50:02.000Z"
-    },
-    {
-      "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
-      "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light im",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg",
-      "date": "2026-12-17T20:40:06.000Z"
-    },
-    {
-      "title": "New benchmark pits leading long-read RNA sequencing technologies against one another",
-      "link": "https://phys.org/news/2026-12-benchmark-pits-rna-sequencing-technologies.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Australian researchers have pitted the world's leading \"long-read\" RNA sequencing platforms against each other for the first time, revealing that each carries its own blind spots. Researchers at the Olivia Newton-John Cancer Research Institute (ONJCRI) and WEH",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rna-sequencing.jpg",
-      "date": "2026-12-17T20:20:10.000Z"
-    },
-    {
-      "title": "A Tongan tale of stones hurled at a giant bird leads scientists to signs of past tsunamis",
-      "link": "https://phys.org/news/2026-12-tongan-tale-stones-hurled-giant.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "In one Tongan mythological story, carried through generations by oral tradition, a bird bigger than a house flees the island of 'Eua with the demigod Maui Kisikisi and his father in pursuit. The two hurl stones at the bird, scattering them along the shores of ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-tongan-tale-of-a-gia.jpg",
-      "date": "2026-12-17T19:40:13.000Z"
-    },
-    {
-      "title": "Largest aerial penguin survey yet photographs hundreds of Antarctic colonies",
-      "link": "https://phys.org/news/2026-12-largest-aerial-penguin-survey-hundreds.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Scientists from the British Antarctic Survey (BAS) have completed the largest aerial survey of penguins ever undertaken, capturing unprecedented images of hundreds of colonies across the Antarctic Peninsula. Using a high-resolution camera mounted on a BAS airc",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-aerial-view-of-a-pe.jpg",
-      "date": "2026-12-17T19:30:01.000Z"
-    },
-    {
-      "title": "GPU-accelerated 3D simulator models complex underground fluid flow in just over 10 minutes",
-      "link": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gpu-accelerated-3d-sim.jpg",
-      "date": "2026-12-17T19:20:04.000Z"
     },
     {
       "title": "Overdue book returned to Maine library after nearly 20 years",
