@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T15:45:44.972Z",
-  "total": 64,
+  "updated": "2026-12-18T18:56:13.032Z",
+  "total": 65,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
@@ -9,6 +9,69 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Ancient charcoal offers clues to how Bronze Age villagers adapted to a drier climate",
+      "link": "https://phys.org/news/2026-12-ancient-charcoal-clues-bronze-age.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "The Mesopotamia region between the Euphrates and Tigris rivers plays a crucial role in human history. It was there that the earliest experiments with writing, state societies and administration took place. But how did people interact with their environment bac",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/no-drastic-changes-in.jpg",
+      "date": "2026-12-18T18:40:04.000Z"
+    },
+    {
+      "title": "Security camera footage offers a new way to measure earthquakes and improve models",
+      "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the secon",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-fault-emerges.jpg",
+      "date": "2026-12-18T18:00:02.000Z"
+    },
+    {
+      "title": "To speed up muons, scientists have to make them sluggish first",
+      "link": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/to-speed-up-muons-scie.jpg",
+      "date": "2026-12-18T17:40:01.000Z"
+    },
+    {
+      "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg\"> The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and \"",
+      "image": "https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg",
+      "date": "2026-12-18T17:16:01.000Z"
+    },
+    {
+      "title": "Woman wins $100,000 lottery prize while Christmas shopping",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg\"> An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a ",
+      "image": "https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg",
+      "date": "2026-12-18T17:04:45.000Z"
+    },
+    {
+      "title": "Ancient galaxy offers clues to how the universe's first stars formed",
+      "link": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars in the universe—\"pristine\" stars without elements heavier than hydrogen and helium. The researchers usi",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/evidence-stacks-up-res.jpg",
+      "date": "2026-12-18T16:20:04.000Z"
+    },
+    {
+      "title": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
+      "link": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg\"> An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than ",
+      "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg",
+      "date": "2026-12-18T15:56:46.000Z"
+    },
     {
       "title": "Physics explains how breast tumors develop over years",
       "link": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
@@ -55,15 +118,6 @@
       "date": "2026-12-18T13:57:43.000Z"
     },
     {
-      "title": "Sound waves and milling turn zinc and water into nanoparticles at ultra-high concentrations",
-      "link": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have deve",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sound-waves-and-millin.jpg",
-      "date": "2026-12-18T13:40:03.000Z"
-    },
-    {
       "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -71,15 +125,6 @@
       "snippet": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could r",
       "image": "",
       "date": "2026-12-18T12:40:54.000Z"
-    },
-    {
-      "title": "A hidden food shortage may limit young lobster survival",
-      "link": "https://phys.org/news/2026-12-hidden-food-shortage-limit-young.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "With more than 90% of U.S. lobster landings coming from the Gulf of Maine, the species is a vital cultural and economic resource for Maine and Atlantic Canada. The long-term health of American lobster populations is a growing priority for scientists, industry ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-hidden-food-shortage-1.jpg",
-      "date": "2026-12-18T12:40:02.000Z"
     },
     {
       "title": "Ancient Romans may have loved this mysterious plant into extinction",
@@ -98,15 +143,6 @@
       "snippet": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, wh",
       "image": "",
       "date": "2026-12-18T11:32:48.000Z"
-    },
-    {
-      "title": "Star that may be over 13 billion years old reveals an unexpected mix of elements",
-      "link": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Using a fleet of telescopes, including the European Southern Observatory's Very Large Telescope (ESO's VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the sun's iron,",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-star-with-uniq.jpg",
-      "date": "2026-12-18T11:00:01.000Z"
     },
     {
       "title": "This australian frog has a hidden color-shifting superpower",
@@ -359,33 +395,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg\"> A Maryland man scored a $50,000 prize from a Pick 4 lottery drawing when he used his wife's hotel r",
       "image": "https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg",
       "date": "2026-12-14T18:36:31.000Z"
-    },
-    {
-      "title": "Watch: Police rescue dog struggling to swim in frigid New Jersey water",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/toms-river-dog-cold-water-rescue/9281797272405/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9281797272405/2026/i/17972724981340/v1.5/Police-rescue-dog-struggling-to-swim-in-frigid-New-Jersey-water.jpg\"> A New Jersey police officer waded out into frigid waters to rescue a 100-pound dog struggling to stay afloat",
-      "image": "https://cdnph.upi.com/ph/st/th/9281797272405/2026/i/17972724981340/v1.5/Police-rescue-dog-struggling-to-swim-in-frigid-New-Jersey-water.jpg",
-      "date": "2026-12-14T18:22:06.000Z"
-    },
-    {
-      "title": "Watch: British family sits down to eat 52-year-old Christmas pudding",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/52-year-old-christmas-pudding/2011797271837/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2011797271837/2026/i/17972719901512/v1.5/British-family-sits-down-to-eat-52-year-old-Christmas-pudding.jpg\"> A British man willfully destroyed a unique heirloom when he gathered his family to eat a Christmas pudding his",
-      "image": "https://cdnph.upi.com/ph/st/th/2011797271837/2026/i/17972719901512/v1.5/British-family-sits-down-to-eat-52-year-old-Christmas-pudding.jpg",
-      "date": "2026-12-14T18:14:04.000Z"
-    },
-    {
-      "title": "Watch: Idaho man performs 61 juggling tricks in 60 seconds",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/guinness-world-records-david-rush-juggling-tricks/7141797266950/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7141797266950/2026/i/17972672345255/v1.5/Idaho-man-performs-61-juggling-tricks-in-60-seconds.jpg\"> The Idaho man who holds the most concurrent Guinness World Records titles performed 61 juggling tricks in 60 seconds to ",
-      "image": "https://cdnph.upi.com/ph/st/th/7141797266950/2026/i/17972672345255/v1.5/Idaho-man-performs-61-juggling-tricks-in-60-seconds.jpg",
-      "date": "2026-12-14T16:54:55.000Z"
     },
     {
       "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
