@@ -1,14 +1,31 @@
 {
-  "updated": "2026-12-18T21:43:53.777Z",
-  "total": 66,
+  "updated": "2026-12-19T01:04:29.395Z",
+  "total": 65,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment",
-    "Google News · Bizarre stories"
+    "BBC · Science & Environment"
   ],
   "items": [
+    {
+      "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
+      "link": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/retreat-of-the-ten-tho.jpg",
+      "date": "2026-12-18T22:20:04.000Z"
+    },
+    {
+      "title": "Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook'",
+      "link": "https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Extracts from Much Ado About Nothing have been discovered in a late 16th-century manuscript giving fascinating new evidence of the early reception of Shakespeare's plays. The discovery gives insight into how the play, first printed in 1600, was read and interp",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/shakespeare-1.jpg",
+      "date": "2026-12-18T22:00:04.000Z"
+    },
     {
       "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
       "link": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
@@ -53,24 +70,6 @@
       "snippet": "The Mesopotamia region between the Euphrates and Tigris rivers plays a crucial role in human history. It was there that the earliest experiments with writing, state societies and administration took place. But how did people interact with their environment bac",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/no-drastic-changes-in.jpg",
       "date": "2026-12-18T18:40:04.000Z"
-    },
-    {
-      "title": "Security camera footage offers a new way to measure earthquakes and improve models",
-      "link": "https://phys.org/news/2026-12-camera-footage-earthquakes.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A devastating earthquake earlier this year in southwestern Japan provided a rare opportunity to study these natural disasters in a new way. Closed-circuit television (CCTV) cameras happened to capture faults in the ground rupturing in real time, only the secon",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-fault-emerges.jpg",
-      "date": "2026-12-18T18:00:02.000Z"
-    },
-    {
-      "title": "To speed up muons, scientists have to make them sluggish first",
-      "link": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/to-speed-up-muons-scie.jpg",
-      "date": "2026-12-18T17:40:01.000Z"
     },
     {
       "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
@@ -593,15 +592,6 @@
       "snippet": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rath",
       "image": "",
       "date": "2026-11-26T10:46:17.000Z"
-    },
-    {
-      "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
-      "image": "",
-      "date": "2026-11-22T08:00:00.000Z"
     }
   ]
 }
