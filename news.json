@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-19T01:04:29.395Z",
-  "total": 65,
+  "updated": "2026-12-19T03:49:37.437Z",
+  "total": 64,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment"
+    "BBC · Science & Environment",
+    "Google News · Bizarre stories"
   ],
   "items": [
     {
@@ -52,24 +53,6 @@
       "snippet": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenhei",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chart-shows-how-high-t.jpg",
       "date": "2026-12-18T19:40:08.000Z"
-    },
-    {
-      "title": "Beyond the prefrontal cortex: A wake-up call for working memory research",
-      "link": "https://phys.org/news/2026-12-prefrontal-cortex-memory.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Using novel brain data and a digital model of the human brain, researchers at the University of Amsterdam have discovered that working memory operates differently than previously assumed. Rather than relying solely on a single, powerful local circuit in the pr",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-perspective-on-w.jpg",
-      "date": "2026-12-18T19:00:11.000Z"
-    },
-    {
-      "title": "Ancient charcoal offers clues to how Bronze Age villagers adapted to a drier climate",
-      "link": "https://phys.org/news/2026-12-ancient-charcoal-clues-bronze-age.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "The Mesopotamia region between the Euphrates and Tigris rivers plays a crucial role in human history. It was there that the earliest experiments with writing, state societies and administration took place. But how did people interact with their environment bac",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/no-drastic-changes-in.jpg",
-      "date": "2026-12-18T18:40:04.000Z"
     },
     {
       "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
@@ -592,6 +575,15 @@
       "snippet": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rath",
       "image": "",
       "date": "2026-11-26T10:46:17.000Z"
+    },
+    {
+      "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5",
+      "source": "Google News · Bizarre stories",
+      "category": "Curious stories",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
+      "image": "",
+      "date": "2026-11-22T08:00:00.000Z"
     }
   ]
 }
