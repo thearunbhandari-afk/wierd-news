@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-19T03:49:37.437Z",
+  "updated": "2026-12-19T06:57:02.319Z",
   "total": 64,
   "sources": [
+    "ScienceDaily · Strange & Offbeat",
     "Phys.org",
     "UPI · Odd News",
-    "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to",
+      "image": "",
+      "date": "2026-12-19T04:11:40.000Z"
+    },
     {
       "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
       "link": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
@@ -566,15 +575,6 @@
       "snippet": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises ques",
       "image": "",
       "date": "2026-11-27T01:05:56.000Z"
-    },
-    {
-      "title": "This 345-million-year-old fossil had scientists fooled for decades",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades. Advanced X-ray imaging revealed hidden gills and thousands of tiny teeth, exposing a primitive aquatic or amphibious creature rath",
-      "image": "",
-      "date": "2026-11-26T10:46:17.000Z"
     },
     {
       "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
