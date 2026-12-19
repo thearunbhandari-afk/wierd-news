@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-19T12:54:49.083Z",
-  "total": 65,
+  "updated": "2026-12-19T15:42:12.931Z",
+  "total": 66,
   "sources": [
-    "ScienceDaily · Strange & Offbeat",
     "Phys.org",
+    "ScienceDaily · Strange & Offbeat",
     "UPI · Odd News",
     "BBC · Science & Environment",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Accidental discovery leads to a flu test that uses an airborne signal",
+      "link": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Imagine a small device—much like a smoke detector—mounted on the ceiling, keeping watch for airborne influenza particles. The technology could be installed in classrooms, hospitals or livestock barns to help prevent unnecessary transmission—perhaps even sendin",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-invent-tec-2.jpg",
+      "date": "2026-12-19T14:00:01.000Z"
+    },
+    {
+      "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+      "link": "https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A long-standing problem in chemistry is constructing the desired form of certain target molecules. One example is a chiral tertiary alcohol, a structure with an alcohol group attached to a central carbon that also carries three different carbon-based groups. T",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-chemistry-strategy.jpg",
+      "date": "2026-12-19T13:00:06.000Z"
+    },
     {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
@@ -53,15 +71,6 @@
       "snippet": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can b",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg",
       "date": "2026-12-18T20:20:01.000Z"
-    },
-    {
-      "title": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer",
-      "link": "https://phys.org/news/2026-12-drove-extraordinary-storms-el-nio.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "In November 2026, Earth crossed a temperature threshold that sounded alarm bells around the world. For the first time in modern recordkeeping, the average global surface air temperature for an entire month was more than 2 degrees Celsius (3.6 degrees Fahrenhei",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chart-shows-how-high-t.jpg",
-      "date": "2026-12-18T19:40:08.000Z"
     },
     {
       "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
