@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:42:12.931Z",
+  "updated": "2026-12-19T18:48:22.323Z",
   "total": 66,
   "sources": [
     "Phys.org",
@@ -9,6 +9,24 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+      "link": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny su",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
+      "date": "2026-12-19T18:20:01.000Z"
+    },
+    {
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "link": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/detail-of-a-yeast-ring.jpg",
+      "date": "2026-12-19T17:00:02.000Z"
+    },
     {
       "title": "Accidental discovery leads to a flu test that uses an airborne signal",
       "link": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
@@ -53,24 +71,6 @@
       "snippet": "Extracts from Much Ado About Nothing have been discovered in a late 16th-century manuscript giving fascinating new evidence of the early reception of Shakespeare's plays. The discovery gives insight into how the play, first printed in 1600, was read and interp",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/shakespeare-1.jpg",
       "date": "2026-12-18T22:00:04.000Z"
-    },
-    {
-      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
-      "link": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research o",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-cavities-trap-lig.jpg",
-      "date": "2026-12-18T20:40:05.000Z"
-    },
-    {
-      "title": "Reading hidden polarization patterns with quantum light",
-      "link": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can b",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg",
-      "date": "2026-12-18T20:20:01.000Z"
     },
     {
       "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
