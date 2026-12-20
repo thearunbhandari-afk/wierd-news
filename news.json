@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T15:45:23.129Z",
-  "total": 71,
+  "updated": "2026-12-20T18:54:59.557Z",
+  "total": 73,
   "sources": [
     "Phys.org",
     "BBC · Science & Environment",
@@ -10,6 +10,24 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
+      "link": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from t",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mapping-an-organized-p.jpg",
+      "date": "2026-12-20T18:00:01.000Z"
+    },
+    {
+      "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
+      "link": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-and-long-lost-sea.jpg",
+      "date": "2026-12-20T17:10:01.000Z"
+    },
     {
       "title": "Fossil hunters uncover Japan's oldest known mammal relative",
       "link": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
