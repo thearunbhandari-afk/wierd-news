@@ -1,14 +1,42 @@
 {
-  "updated": "2026-12-20T12:56:56.268Z",
-  "total": 68,
+  "updated": "2026-12-20T15:45:23.129Z",
+  "total": 71,
   "sources": [
-    "BBC · Science & Environment",
     "Phys.org",
+    "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
     "UPI · Odd News",
-    "Google News · Bizarre stories"
+    "Google News · Bizarre stories",
+    "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Fossil hunters uncover Japan's oldest known mammal relative",
+      "link": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mamma",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-finds-japans.jpg",
+      "date": "2026-12-20T15:00:01.000Z"
+    },
+    {
+      "title": "People in cities know less about nature than those in the countryside",
+      "link": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship w",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/people-in-cities-know.jpg",
+      "date": "2026-12-20T14:00:02.000Z"
+    },
+    {
+      "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+      "link": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reactions that have remained difficult to fully ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-uncovers-5.jpg",
+      "date": "2026-12-20T13:00:01.000Z"
+    },
     {
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
       "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
@@ -80,15 +108,6 @@
       "snippet": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to",
       "image": "",
       "date": "2026-12-19T04:11:40.000Z"
-    },
-    {
-      "title": "Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia",
-      "link": "https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "\"The Odyssey\" is one of the oldest surviving poems about an adventurous journey between fantasy and real-world geography. But Odysseus was not the only ancient Greek to face the dangers of the unknown.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/retreat-of-the-ten-tho.jpg",
-      "date": "2026-12-18T22:20:04.000Z"
     },
     {
       "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
@@ -620,6 +639,15 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWW8tbGRkNVhreVZoTEkxY2syUmRVc3BVUlBlSWNrbE5iRE1OaVFDVVQxNGxhOFhPU1pIQlpqdk5OU3VXWUxKYndEY282VU5CVnR4cUNmWW1fMmRoc3RtX19qazRHRmhUUWlhZ3lUQTFncU1BRVRzQXpvM2g?oc=5\" target=\"_blank\">It's 80km long, 10km",
       "image": "",
       "date": "2026-11-14T08:00:00.000Z"
+    },
+    {
+      "title": "Kraków, November 7, 2026: A Day of Tragedy, Courage, and Extraordinary Humanity - Smerconish.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0JFdmU5Qi10Y21yeUU4YmtpRlN2V2xCdlJadXRrcXBKeS1mYjE3OXlrdHJTdDlCR0ZrUm9lWDhxb2hOTW5lU1NtWnFKbDZrdTNGMDBsbEVKZkFTMXNOSWpVNGo5UU94SVJDY1ptWmdRdGRpekRMUnJGRkpCdVdPVmJQbmJUY1FTYXBKQmtaRWVPZkFwOG9RQU1mUEk4MXZXNlNpYkd0MHhtM3p3VmtXdDFYaV9Vb2RrdTNoRA?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0JFdmU5Qi10Y21yeUU4YmtpRlN2V2xCdlJadXRrcXBKeS1mYjE3OXlrdHJTdDlCR0ZrUm9lWDhxb2hOTW5lU1NtWnFKbDZrdTNGMDBsbEVKZkFTMXNOSWpVNGo5UU94SVJDY1ptWmdRdGRpekRMUnJGRkpCdVdPVmJQbmJUY1FTYXBKQmtaRWVPZkFwOG9RQU1mUE",
+      "image": "",
+      "date": "2026-11-07T08:00:00.000Z"
     }
   ]
 }
