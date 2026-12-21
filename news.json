@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T07:32:31.856Z",
-  "total": 71,
+  "updated": "2026-12-21T10:08:03.482Z",
+  "total": 72,
   "sources": [
     "Phys.org",
     "BBC · Science & Environment",
@@ -10,6 +10,24 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Mechanical forces unlock a hidden ability to form joints in fish fins",
+      "link": "https://phys.org/news/2026-12-mechanical-hidden-ability-joints-fish.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers have discovered that fish fins possess a hidden ability to form synovial joint–like structures, even at skeletal interfaces that normally lack joint cavities.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mechanical-forces-unlo.jpg",
+      "date": "2026-12-21T10:00:02.000Z"
+    },
+    {
+      "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+      "link": "https://phys.org/news/2026-12-displayed-precision-centuries-winter-solstice.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Rising some four stories above the Ohio River in Indiana, this pyramid-like monument still leaves archaeologists wondering just how long it took the region's early inhabitants to build the ancient earthen structure.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/winter-solstice-native.jpg",
+      "date": "2026-12-21T09:19:27.000Z"
+    },
     {
       "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
       "link": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
@@ -90,15 +108,6 @@
       "snippet": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
       "date": "2026-12-19T20:30:01.000Z"
-    },
-    {
-      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
-      "link": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny su",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
-      "date": "2026-12-19T18:20:01.000Z"
     },
     {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
