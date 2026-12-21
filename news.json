@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T18:57:16.870Z",
-  "total": 65,
+  "updated": "2026-12-21T21:50:09.625Z",
+  "total": 67,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
@@ -11,6 +11,51 @@
   ],
   "items": [
     {
+      "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
+      "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Producing fuels and chemicals with renewable electricity could help reduce our dependence on fossil fuels. One way to do this is through electrolysis, a process that uses electricity to drive chemical reactions.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-predicts-how-long-e.jpg",
+      "date": "2026-12-21T21:30:02.000Z"
+    },
+    {
+      "title": "Protein-driven heat response in plants could bolster crop production",
+      "link": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condens",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-driven-heat.jpg",
+      "date": "2026-12-21T21:20:03.000Z"
+    },
+    {
+      "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
+      "link": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct human relatives, Homo naledi. Discovered in",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extinct-human-relative.jpg",
+      "date": "2026-12-21T20:20:06.000Z"
+    },
+    {
+      "title": "Mysterious group of dinosaur-era birds more widespread than thought",
+      "link": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A group of prehistoric birds that lived alongside the dinosaurs was far more diverse and widespread than previously thought, according to new research published on Dec. 21 in the journal Proceedings of the National Academy of Sciences.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/prehistoric-birds.jpg",
+      "date": "2026-12-21T20:00:16.000Z"
+    },
+    {
+      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+      "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and gre",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
+      "date": "2026-12-21T19:30:04.000Z"
+    },
+    {
       "title": "One AI dreams up next-generation quantum materials, while another screens them",
       "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
       "source": "Phys.org",
@@ -18,15 +63,6 @@
       "snippet": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although indi",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg",
       "date": "2026-12-21T18:40:08.000Z"
-    },
-    {
-      "title": "Rare Milky Way nova erupts twice in less than a decade",
-      "link": "https://phys.org/news/2026-12-rare-milky-nova-erupts-decade.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Astronomers have discovered a rare repeating explosion called AT 2026lck in a star system in the Milky Way. The system erupted in 2017 and again in 2026. The paper was posted to the arXiv preprint server on Dec. 8.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/astronomers-discover-a-9.jpg",
-      "date": "2026-12-21T17:40:04.000Z"
     },
     {
       "title": "California woman's Doctor Doom collection earns world record",
@@ -63,24 +99,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3431797872419/2026/i/17978725656479/v1.5/Second-missing-capybara-recovered-in-Thailand.jpg\"> An animal rescue group in Thailand said the second of two capybaras that escaped last week has been located and brought home.",
       "image": "https://cdnph.upi.com/ph/st/th/3431797872419/2026/i/17978725656479/v1.5/Second-missing-capybara-recovered-in-Thailand.jpg",
       "date": "2026-12-21T17:03:01.000Z"
-    },
-    {
-      "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
-      "link": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Archaeologists have unveiled a new burial shaft in Egypt that includes a collection of artifacts and funerary furnishings at the ancient necropolis of Saqqara, south of Cairo, officials said Monday.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/egypt-antiquities-3.jpg",
-      "date": "2026-12-21T15:50:37.000Z"
-    },
-    {
-      "title": "Future moon bases could look like ancient pyramids",
-      "link": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they're even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats s",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/future-moon-bases-coul.jpg",
-      "date": "2026-12-21T15:40:13.000Z"
     },
     {
       "title": "Watch: Man throws table tennis ball into a cup from 53 feet away",
