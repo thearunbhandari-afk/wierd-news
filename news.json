@@ -1,15 +1,69 @@
 {
-  "updated": "2026-12-21T13:10:47.651Z",
-  "total": 70,
+  "updated": "2026-12-21T15:56:10.275Z",
+  "total": 68,
   "sources": [
     "Phys.org",
-    "BBC · Science & Environment",
-    "ScienceDaily · Strange & Offbeat",
     "UPI · Odd News",
+    "ScienceDaily · Strange & Offbeat",
+    "BBC · Science & Environment",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+      "link": "https://phys.org/news/2026-12-archaeologists-egypt-burial-shaft-linked.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Archaeologists have unveiled a new burial shaft in Egypt that includes a collection of artifacts and funerary furnishings at the ancient necropolis of Saqqara, south of Cairo, officials said Monday.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/egypt-antiquities-3.jpg",
+      "date": "2026-12-21T15:50:37.000Z"
+    },
+    {
+      "title": "Future moon bases could look like ancient pyramids",
+      "link": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they're even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats s",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/future-moon-bases-coul.jpg",
+      "date": "2026-12-21T15:40:13.000Z"
+    },
+    {
+      "title": "Watch: Man throws table tennis ball into a cup from 53 feet away",
+      "link": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1291797863254/2026/i/17978634113335/v1.5/Man-throws-table-tennis-ball-into-a-cup-from-53-feet-away.jpg\"> A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a dista",
+      "image": "https://cdnph.upi.com/ph/st/th/1291797863254/2026/i/17978634113335/v1.5/Man-throws-table-tennis-ball-into-a-cup-from-53-feet-away.jpg",
+      "date": "2026-12-21T14:30:58.000Z"
+    },
+    {
+      "title": "Watch: Chimpanzee escapes Washington sanctuary, crosses highway",
+      "link": "https://www.upi.com/Odd_News/2026/12/21/escaped-chimp-chimpanzee-sanctaury-northwest-washington/2581797862531/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2581797862531/2026/i/17978627706523/v1.5/Chimpanzee-escapes-Washington-sanctuary-crosses-highway.jpg\"> A primate sanctuary in Washington confirmed a chimpanzee escaped the facility and walked across a highway before ret",
+      "image": "https://cdnph.upi.com/ph/st/th/2581797862531/2026/i/17978627706523/v1.5/Chimpanzee-escapes-Washington-sanctuary-crosses-highway.jpg",
+      "date": "2026-12-21T14:19:49.000Z"
+    },
+    {
+      "title": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
+      "link": "https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the University of Hawaiʻi at Mānoa Department of Chemistry. The discovery provides new insigh",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/saturns-moon-titan-icy.jpg",
+      "date": "2026-12-21T13:20:02.000Z"
+    },
+    {
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new ge",
+      "image": "",
+      "date": "2026-12-21T13:00:53.000Z"
+    },
     {
       "title": "Astronomers discover pulsar system with unusually elongated orbit",
       "link": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
@@ -38,49 +92,13 @@
       "date": "2026-12-21T09:19:27.000Z"
     },
     {
-      "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
-      "link": "https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/blind-cave-shrimp-and.jpg",
-      "date": "2026-12-20T22:00:06.000Z"
-    },
-    {
-      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
-      "link": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from t",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mapping-an-organized-p.jpg",
-      "date": "2026-12-20T18:00:01.000Z"
-    },
-    {
-      "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
-      "link": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-and-long-lost-sea.jpg",
-      "date": "2026-12-20T17:10:01.000Z"
-    },
-    {
-      "title": "Fossil hunters uncover Japan's oldest known mammal relative",
-      "link": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Late Triassic Japan has yielded plenty of fossil plants, insects and even fish, but what exactly walked on land is less clear. Now, paleontologists working in Japan may have just discovered the country's first dicynodont, a plant-eating relative of early mamma",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-finds-japans.jpg",
-      "date": "2026-12-20T15:00:01.000Z"
-    },
-    {
-      "title": "People in cities know less about nature than those in the countryside",
-      "link": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "People living in cities have less knowledge of nature than those living in rural areas, according to a new study by researchers at the University of Copenhagen, which for the first time provides a comprehensive picture of the Danish population's relationship w",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/people-in-cities-know.jpg",
-      "date": "2026-12-20T14:00:02.000Z"
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkabl",
+      "image": "",
+      "date": "2026-12-21T08:45:11.000Z"
     },
     {
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
@@ -99,6 +117,24 @@
       "snippet": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
       "date": "2026-12-20T07:05:49.000Z"
+    },
+    {
+      "title": "AI can predict your risk of death from just one photo of your face",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patient",
+      "image": "",
+      "date": "2026-12-19T14:42:02.000Z"
+    },
+    {
+      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean curren",
+      "image": "",
+      "date": "2026-12-19T13:30:03.000Z"
     },
     {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -416,24 +452,6 @@
       "date": "2026-12-15T03:49:38.000Z"
     },
     {
-      "title": "Watch: Washington deputy wrangles loose cows in the road",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/loose-cows-grays-harbor/8541797274331/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8541797274331/2026/i/17972743982394/v1.5/Washington-deputy-wrangles-loose-cows-in-the-road.jpg\"> A Washington sheriff's deputy put his cowboy skills to the test when a herd of escaped cows wandered into a road -- and on",
-      "image": "https://cdnph.upi.com/ph/st/th/8541797274331/2026/i/17972743982394/v1.5/Washington-deputy-wrangles-loose-cows-in-the-road.jpg",
-      "date": "2026-12-14T18:54:28.000Z"
-    },
-    {
-      "title": "Hotel room number earns Md. man a $50,000 lottery prize",
-      "link": "https://www.upi.com/Odd_News/2026/12/14/lotto-Maryland-Lottery-hotel-room-number-pick-4/4341797273308/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg\"> A Maryland man scored a $50,000 prize from a Pick 4 lottery drawing when he used his wife's hotel r",
-      "image": "https://cdnph.upi.com/ph/st/th/4341797273308/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Hotel-room-number-earns-Md-man-a-50000-lottery-prize.jpg",
-      "date": "2026-12-14T18:36:31.000Z"
-    },
-    {
       "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -576,42 +594,6 @@
       "snippet": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have pl",
       "image": "",
       "date": "2026-12-01T01:32:12.000Z"
-    },
-    {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, dem",
-      "image": "",
-      "date": "2026-12-01T00:06:49.000Z"
-    },
-    {
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball",
-      "image": "",
-      "date": "2026-11-30T02:03:01.000Z"
-    },
-    {
-      "title": "Blackbirds may recognize venomous snakes without ever encountering them",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Red-winged blackbirds may possess a remarkable ability to distinguish dangerous snakes from relatively harmless ones, even without previous experience encountering them. Researchers at Oregon State University discovered that these fiercely protective birds rou",
-      "image": "",
-      "date": "2026-11-29T03:18:11.000Z"
-    },
-    {
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises ques",
-      "image": "",
-      "date": "2026-11-27T01:05:56.000Z"
     },
     {
       "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
