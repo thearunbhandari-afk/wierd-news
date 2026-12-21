@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T10:08:03.482Z",
-  "total": 72,
+  "updated": "2026-12-21T13:10:47.651Z",
+  "total": 70,
   "sources": [
     "Phys.org",
     "BBC · Science & Environment",
@@ -10,6 +10,15 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Astronomers discover pulsar system with unusually elongated orbit",
+      "link": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Neutron stars are very dense remnants left behind after the explosion and collapse of massive stars. Some of these stars, called pulsars, emit beams of radiation that produce detectable pulses as they rotate and as their beams sweep across the Earth.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/astronomers-discover-p.jpg",
+      "date": "2026-12-21T12:40:02.000Z"
+    },
     {
       "title": "Mechanical forces unlock a hidden ability to form joints in fish fins",
       "link": "https://phys.org/news/2026-12-mechanical-hidden-ability-joints-fish.html",
@@ -74,15 +83,6 @@
       "date": "2026-12-20T14:00:02.000Z"
     },
     {
-      "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
-      "link": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Scientists have long investigated ways to destroy PFAS, the persistent synthetic chemicals commonly known as \"forever chemicals.\" But even when exposed to extreme heat, the compounds undergo a series of chemical reactions that have remained difficult to fully ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-uncovers-5.jpg",
-      "date": "2026-12-20T13:00:01.000Z"
-    },
-    {
       "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
       "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -99,15 +99,6 @@
       "snippet": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
       "date": "2026-12-20T07:05:49.000Z"
-    },
-    {
-      "title": "New shrew found hiding out in the Rockies",
-      "link": "https://phys.org/news/2026-12-shrew-rockies.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/named-after-the-ute-wo.jpg",
-      "date": "2026-12-19T20:30:01.000Z"
     },
     {
       "title": "Honeybee semen contains a secret weapon against a deadly parasite",
@@ -288,15 +279,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg\"> A Maryland man used his wedding anniversary date as lottery numbers and ended up winning $50,000",
       "image": "https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg",
       "date": "2026-12-16T17:28:01.000Z"
-    },
-    {
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
-      "date": "2026-12-16T16:45:38.000Z"
     },
     {
       "title": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
