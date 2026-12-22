@@ -1,58 +1,94 @@
 {
-  "updated": "2026-12-22T18:59:28.798Z",
-  "total": 66,
+  "updated": "2026-12-22T21:46:18.274Z",
+  "total": 69,
   "sources": [
     "Phys.org",
+    "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment",
     "Google News · Bizarre stories"
   ],
   "items": [
     {
-      "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
-      "link": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
+      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+      "link": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
       "source": "Phys.org",
       "category": "Science & discoveries",
-      "snippet": "A total of 352 supermassive black hole candidates emitting strong radio waves have been identified in the early universe, just 800 million to 1.6 billion years after the Big Bang. By combining deep, wide-field optical images from the Subaru Telescope with obse",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/large-number-of-radio.jpg",
-      "date": "2026-12-22T18:20:06.000Z"
+      "snippet": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/samples-suggest-that-m.jpg",
+      "date": "2026-12-22T21:40:06.000Z"
     },
     {
-      "title": "New map of Lagoon Nebula solves decades-old cosmic mystery",
-      "link": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
+      "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+      "link": "https://phys.org/news/2026-12-events-year-advance.html",
       "source": "Phys.org",
       "category": "Science & discoveries",
-      "snippet": "New work from Universidad de Chile graduate student Amrita Singh has major implications for galaxy formation and evolution and resolves a longstanding astrophysical mystery about how to measure the chemical composition of the gas interspersed among stars withi",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-map-of-lagoon-nebu.jpg",
-      "date": "2026-12-22T18:00:01.000Z"
+      "snippet": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/extreme-heat.jpg",
+      "date": "2026-12-22T21:40:02.000Z"
     },
     {
-      "title": "Brain imprint offers clues to how Cretaceous flying reptiles sensed their wings during flight",
-      "link": "https://phys.org/news/2026-12-brain-imprint-clues-cretaceous-flying.html",
+      "title": "The hidden work that keeps fashion rental in circulation",
+      "link": "https://phys.org/news/2026-12-hidden-fashion-rental-circulation.html",
       "source": "Phys.org",
       "category": "Science & discoveries",
-      "snippet": "The identification in England of a new species of tapejarid—a group of pterosaurs, flying reptiles of the dinosaur era—has reshaped scientists' understanding of the group's evolutionary history. The study, published in the Zoological Journal of the Linnean Soc",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-species-of-creta.jpg",
-      "date": "2026-12-22T17:00:06.000Z"
+      "snippet": "Renting out an unworn dress may sound simple. Its owner lists it online, sends it to a borrower and earns money when it is rented again. But new research from King's Business School finds that keeping clothes moving between renters requires far more. The resea",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/expensive-dress.jpg",
+      "date": "2026-12-22T21:10:03.000Z"
     },
     {
-      "title": "The dinosaur body plan began evolving before dinosaurs walked the Earth",
-      "link": "https://phys.org/news/2026-12-dinosaur-body-began-evolving-dinosaurs.html",
+      "title": "Laser light permanently changes diamond surfaces to tune tiny quantum defects",
+      "link": "https://phys.org/news/2026-12-laser-permanently-diamond-surfaces-tune.html",
       "source": "Phys.org",
       "category": "Science & discoveries",
-      "snippet": "Dinosaurs evolved from a group of ancient reptiles known as archosaurs during the Triassic Period. However, exactly when and in what order they acquired their distinctive anatomical features is still the subject of considerable scientific debate. Now, a study ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-dinosaur-body-plan-1.jpg",
-      "date": "2026-12-22T16:40:10.000Z"
+      "snippet": "Researchers from the University of Basel have demonstrated that the chemical properties of diamond surfaces can be controlled and permanently altered using laser light. The study could pave the way for the development of powerful quantum technologies.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tailoring-diamond-surf.jpg",
+      "date": "2026-12-22T21:10:01.000Z"
     },
     {
-      "title": "Solving the mystery of slow beta decays: The curious case of potassium-54",
-      "link": "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
+      "title": "After centuries of unverified claims, scientists finally confirm that nautiluses make pearls too",
+      "link": "https://phys.org/news/2026-12-centuries-unverified-scientists-nautiluses-pearls.html",
       "source": "Phys.org",
       "category": "Science & discoveries",
-      "snippet": "The nuclear decays that help forge gold and platinum run slower than theory predicts, and the reason has long been debated. Now UT physicists and colleagues have used new theory calculations and powerful tools at Michigan State University's Facility for Rare I",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/solving-the-mystery-of.jpg",
-      "date": "2026-12-22T16:40:03.000Z"
+      "snippet": "Oysters and mussels are well known for forming pearls, but legend has it that a cousin of squids and octopuses—the nautilus—can also make these valuable gems. While \"nautilus pearls\" can be found on the market, there was never any real proof that the nautilus ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/after-centuries-of-unv-1.jpg",
+      "date": "2026-12-22T20:40:08.000Z"
+    },
+    {
+      "title": "'Brainless' sea anemone reveals unexpected neural complexity around its mouth",
+      "link": "https://phys.org/news/2026-12-brainless-sea-anemone-reveals-unexpected.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "For humans, behavior that involves thinking, feeling and moving seems inseparable from having a brain and spinal cord. The sea anemone Nematostella vectensis has neither, yet it can coordinate a multistep feeding routine, snaring swimming brine shrimp with its",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/stowers-scientists-dis.jpg",
+      "date": "2026-12-22T20:30:02.000Z"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "date": "2026-12-22T20:13:34.000Z"
+    },
+    {
+      "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
+      "link": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Brown University physicists have discovered a new method for probing the key physical properties of magnetic tunnel junctions (MTJs), quantum devices used in cutting-edge computer memory systems and ultrapowerful sensors. The technology could improve advanced ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-magnetic-whirlwin.jpg",
+      "date": "2026-12-22T20:10:01.000Z"
+    },
+    {
+      "title": "Disease risk in horses changes with the seasons, scientists discover",
+      "link": "https://phys.org/news/2026-12-disease-horses-seasons-scientists.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "New research by University of Manchester scientists suggests that understanding seasonal changes in both parasites and their horse hosts could help us better predict and manage disease. The discovery comes against a backdrop of two distinct challenges: climate",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ponies.jpg",
+      "date": "2026-12-22T19:00:08.000Z"
     },
     {
       "title": "Look: Owl attempts to grab chihuahua, crashes into parked car",
@@ -98,15 +134,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg\"> Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
       "image": "https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg",
       "date": "2026-12-22T15:01:53.000Z"
-    },
-    {
-      "title": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
-      "link": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosau",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-describe-a.jpg",
-      "date": "2026-12-22T15:00:06.000Z"
     },
     {
       "title": "Watch: Deaf cat named Donut is the loudest in the world",
