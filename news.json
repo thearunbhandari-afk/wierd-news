@@ -1,14 +1,95 @@
 {
-  "updated": "2026-12-22T13:06:14.166Z",
-  "total": 72,
+  "updated": "2026-12-22T15:55:41.824Z",
+  "total": 68,
   "sources": [
-    "Phys.org",
-    "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
+    "Phys.org",
+    "BBC · Science & Environment",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Look: Owl attempts to grab chihuahua, crashes into parked car",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2041797954379/2026/i/17979544784178/v1.5/Owl-attempts-to-grab-chihuahua-crashes-into-parked-car.jpg\"> Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stu",
+      "image": "https://cdnph.upi.com/ph/st/th/2041797954379/2026/i/17979544784178/v1.5/Owl-attempts-to-grab-chihuahua-crashes-into-parked-car.jpg",
+      "date": "2026-12-22T15:48:36.000Z"
+    },
+    {
+      "title": "Ohio woman's $100,000 lottery ticket was a birthday present",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/lotto-ohio-lottery-birthday-present/8611797953970/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8611797953970/2026/i/17979540292679/v1.5/Ohio-womans-100000-lottery-ticket-was-a-birthday-present.jpg\"> An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
+      "image": "https://cdnph.upi.com/ph/st/th/8611797953970/2026/i/17979540292679/v1.5/Ohio-womans-100000-lottery-ticket-was-a-birthday-present.jpg",
+      "date": "2026-12-22T15:41:14.000Z"
+    },
+    {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote br",
+      "image": "",
+      "date": "2026-12-22T15:37:12.000Z"
+    },
+    {
+      "title": "Watch: Loose pig dubbed 'Yogurt' by California deputies",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/los-angeles-county-loose-pig-yogurt/5511797951939/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5511797951939/2026/i/17979521477464/v1.5/Loose-pig-dubbed-Yogurt-by-California-deputies.jpg\"> Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
+      "image": "https://cdnph.upi.com/ph/st/th/5511797951939/2026/i/17979521477464/v1.5/Loose-pig-dubbed-Yogurt-by-California-deputies.jpg",
+      "date": "2026-12-22T15:09:24.000Z"
+    },
+    {
+      "title": "Watch: Stranded dog rescued from canal bed in Texas",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/el-paso-canal-bed-basset-hound/4901797951560/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg\"> Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
+      "image": "https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg",
+      "date": "2026-12-22T15:01:53.000Z"
+    },
+    {
+      "title": "Dinosaur tail preserves tooth marks from a Pyrenees predator's meal",
+      "link": "https://phys.org/news/2026-12-dinosaur-tail-tooth-pyrenees-predator.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A research team led by the Institut Català de Paleontologia Miquel Crusafont (ICP-CERCA) has described one of the most unusual dinosaur fossils discovered in the Pyrenees. It is a semiarticulated fragment of the tail of a herbivorous dinosaur from the hadrosau",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-describe-a.jpg",
+      "date": "2026-12-22T15:00:06.000Z"
+    },
+    {
+      "title": "Watch: Deaf cat named Donut is the loudest in the world",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8321797948063/2026/i/17979481931345/v1.5/Deaf-cat-named-Donut-is-the-loudest-in-the-world.jpg\"> A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured ",
+      "image": "https://cdnph.upi.com/ph/st/th/8321797948063/2026/i/17979481931345/v1.5/Deaf-cat-named-Donut-is-the-loudest-in-the-world.jpg",
+      "date": "2026-12-22T14:03:49.000Z"
+    },
+    {
+      "title": "Loose emu wrangled in Kentucky, officials seek owner",
+      "link": "https://www.upi.com/Odd_News/2026/12/22/murray-kentucky-loose-emu/4831797946853/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg\"> A loose emu spotted wandering through a Kentucky town was successfully captured in a multi-agency operation, and officia",
+      "image": "https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg",
+      "date": "2026-12-22T13:43:50.000Z"
+    },
+    {
+      "title": "Evolution does not always solve the biggest problem first",
+      "link": "https://phys.org/news/2026-12-evolution-biggest-problem.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In nature, organisms rarely face just one environmental challenge at a time. But what happens when they must adapt to several challenges simultaneously? A new study by researchers at Stockholm University and their collaborators, published in Nature Ecology & E",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/evolution-does-not-alw.jpg",
+      "date": "2026-12-22T13:40:01.000Z"
+    },
     {
       "title": "The citrus fruit that survived 750 years: Researchers uncover rare medieval find",
       "link": "https://phys.org/news/2026-12-citrus-fruit-survived-years-uncover.html",
@@ -55,6 +136,15 @@
       "date": "2026-12-22T07:23:27.000Z"
     },
     {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily compl",
+      "image": "",
+      "date": "2026-12-22T03:47:23.000Z"
+    },
+    {
       "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
       "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -71,60 +161,6 @@
       "snippet": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming si",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tissue-culture-met-1.jpg",
       "date": "2026-12-22T00:40:04.000Z"
-    },
-    {
-      "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
-      "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, t",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg",
-      "date": "2026-12-22T00:20:01.000Z"
-    },
-    {
-      "title": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
-      "link": "https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably de",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/glass-capillary-as-a-m-1.jpg",
-      "date": "2026-12-22T00:00:02.000Z"
-    },
-    {
-      "title": "Giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex",
-      "link": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Even Tyrannosaurus rex did sometimes have reason to fear. Willard, the nickname given to an extraordinary specimen of Triceratops prorsus, one of the largest horned dinosaurs ever scientifically documented, is proof of this. Found in North Dakota (USA) and on ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/life-reconstruction-of.jpg",
-      "date": "2026-12-21T23:00:04.000Z"
-    },
-    {
-      "title": "California mystery fish chorus heard farther north during marine heat wave",
-      "link": "https://phys.org/news/2026-12-california-mystery-fish-chorus-heard.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "In the deep blue sea, scientists have detected sounds from a mystery fish species off California. Now, new research led by UC San Diego's Scripps Institution of Oceanography is using these underwater recordings to reveal how the acoustic presence of the unknow",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/california-mystery-fis.jpg",
-      "date": "2026-12-21T22:40:04.000Z"
-    },
-    {
-      "title": "Noise is the hidden ingredient that makes living crystals ripple",
-      "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties like the way vibrations and sound waves t",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-embryo-crysta.jpg",
-      "date": "2026-12-21T22:20:08.000Z"
-    },
-    {
-      "title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
-      "link": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "If you have ever looked closely at a snow crystal, you might have been struck by its intricate, well-defined patterns, hexagonal shape and delicate, symmetrical branches. In a new study published in Communications Engineering, researchers led by a team at Hokk",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-snow-crystals-g-1.jpg",
-      "date": "2026-12-21T22:00:04.000Z"
     },
     {
       "title": "California woman's Doctor Doom collection earns world record",
@@ -388,15 +424,6 @@
       "date": "2026-12-16T17:28:01.000Z"
     },
     {
-      "title": "Watch: Runaway ram on the lam visits New Jersey Turnpike",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/loose-ram-middlesex-county-new-jersey/1401797437556/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1401797437556/2026/i/17974377713557/v1.5/Runaway-ram-on-the-lam-visits-New-Jersey-Turnpike.jpg\"> A ram on the lam for weeks in New Jersey was caught on camera when he paid a visit to a New Jersey Turnpike off-ramp in Mi",
-      "image": "https://cdnph.upi.com/ph/st/th/1401797437556/2026/i/17974377713557/v1.5/Runaway-ram-on-the-lam-visits-New-Jersey-Turnpike.jpg",
-      "date": "2026-12-16T16:17:07.000Z"
-    },
-    {
       "title": "Galaxy discovery casts light on how stars form",
       "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -406,33 +433,6 @@
       "date": "2026-12-16T16:10:04.000Z"
     },
     {
-      "title": "Watch: Seattle woman boasts collection of 12,209 rubber ducks",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/guinness-world-records-rubber-ducks/6281797436916/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6281797436916/2026/i/17974370659980/v1.5/Seattle-woman-boasts-collection-of-12209-rubber-ducks.jpg\"> The Seattle woman who has held the Guinness World Record for the largest collection of rubber ducks since 2003 has gro",
-      "image": "https://cdnph.upi.com/ph/st/th/6281797436916/2026/i/17974370659980/v1.5/Seattle-woman-boasts-collection-of-12209-rubber-ducks.jpg",
-      "date": "2026-12-16T16:04:55.000Z"
-    },
-    {
-      "title": "Watch: Manatee showing signs of cold stress rescued in Georgia",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/manatee-rescue-savannah-georgia/8741797429389/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8741797429389/2026/i/17974295335996/v1.5/Manatee-showing-signs-of-cold-stress-rescued-in-Georgia.jpg\"> Wildlife officials came to the rescue of an 875-pound manatee that declined to go south for the winter and wound up ",
-      "image": "https://cdnph.upi.com/ph/st/th/8741797429389/2026/i/17974295335996/v1.5/Manatee-showing-signs-of-cold-stress-rescued-in-Georgia.jpg",
-      "date": "2026-12-16T13:59:29.000Z"
-    },
-    {
-      "title": "Watch: Firefighters rescue woman and her dog from frozen pond",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/aurora-colorado-frozen-pond-woman-dog/8231797428385/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8231797428385/2026/i/17974287197631/v1.5/Firefighters-rescue-woman-and-her-dog-from-frozen-pond.jpg\"> Firefighters in Colorado ended up conducting a double rescue when a dog fell through the ice on a frozen pond, and it",
-      "image": "https://cdnph.upi.com/ph/st/th/8231797428385/2026/i/17974287197631/v1.5/Firefighters-rescue-woman-and-her-dog-from-frozen-pond.jpg",
-      "date": "2026-12-16T13:45:45.000Z"
-    },
-    {
       "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
       "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -440,24 +440,6 @@
       "snippet": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early h",
       "image": "",
       "date": "2026-12-16T12:38:32.000Z"
-    },
-    {
-      "title": "Watch: Red fox makes rare visit to New York's Upper West Side",
-      "link": "https://www.upi.com/Odd_News/2026/12/15/red-fox-manhattan-upper-west-side-rare/1771797351290/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1771797351290/2026/i/17973518003102/v1.5/Red-fox-makes-rare-visit-to-New-Yorks-Upper-West-Side.jpg\"> Multiple New Yorkers have reported rare encounters with a red fox in Manhattan, including two sightings that were caug",
-      "image": "https://cdnph.upi.com/ph/st/th/1771797351290/2026/i/17973518003102/v1.5/Red-fox-makes-rare-visit-to-New-Yorks-Upper-West-Side.jpg",
-      "date": "2026-12-15T16:24:05.000Z"
-    },
-    {
-      "title": "Michigan man with 'time to kill' wins $500,000 lottery prize",
-      "link": "https://www.upi.com/Odd_News/2026/12/15/lotto-Michigan-lottery-time-to-kill/5931797350621/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5931797350621/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Michigan-man-with-time-to-kill-wins-500000-lottery-prize.jpg\"> A Michigan man who \"had some time to kill\" before picking up his son ended up winning a $500,00",
-      "image": "https://cdnph.upi.com/ph/st/th/5931797350621/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Michigan-man-with-time-to-kill-wins-500000-lottery-prize.jpg",
-      "date": "2026-12-15T16:05:36.000Z"
     },
     {
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
@@ -613,15 +595,6 @@
       "date": "2026-12-02T12:58:22.000Z"
     },
     {
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with ",
-      "image": "",
-      "date": "2026-12-02T11:57:59.000Z"
-    },
-    {
       "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -638,15 +611,6 @@
       "snippet": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medica",
       "image": "",
       "date": "2026-12-01T10:21:03.000Z"
-    },
-    {
-      "title": "Ancient skulls challenge decades of thinking about human evolution",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have pl",
-      "image": "",
-      "date": "2026-12-01T01:32:12.000Z"
     },
     {
       "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
