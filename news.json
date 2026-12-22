@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:56:27.030Z",
+  "updated": "2026-12-22T13:06:14.166Z",
   "total": 72,
   "sources": [
     "Phys.org",
@@ -9,6 +9,33 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "The citrus fruit that survived 750 years: Researchers uncover rare medieval find",
+      "link": "https://phys.org/news/2026-12-citrus-fruit-survived-years-uncover.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A new study by researchers at Bar-Ilan University has determined that a small, dried citrus fruit discovered in a cave in Nahal Hever in the Judean Desert is approximately 750 years old. The researchers identified the fruit as a small, sour lime, known today i",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-lemon-that-survive.jpg",
+      "date": "2026-12-22T12:20:08.000Z"
+    },
+    {
+      "title": "DNA reveals a wealth of tiny animals in Antarctic seabed sediments",
+      "link": "https://phys.org/news/2026-12-dna-reveals-wealth-tiny-animals.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Antarctica, the coldest continent on Earth, hosts harsh environments that are uninhabitable for most animal species. Some of the seas around the continent, however, are rich with marine life, including tiny, understudied creatures that are easily overlooked.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-a-wealt.jpg",
+      "date": "2026-12-22T12:20:06.000Z"
+    },
+    {
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
+      "date": "2026-12-22T11:04:36.000Z"
+    },
     {
       "title": "El Niño watch: The impacts around the world this week",
       "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
@@ -98,33 +125,6 @@
       "snippet": "If you have ever looked closely at a snow crystal, you might have been struck by its intricate, well-defined patterns, hexagonal shape and delicate, symmetrical branches. In a new study published in Communications Engineering, researchers led by a team at Hokk",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-snow-crystals-g-1.jpg",
       "date": "2026-12-21T22:00:04.000Z"
-    },
-    {
-      "title": "Did the megalodon swim as far north as the Arctic? A fossil tooth from more than 100 years ago may hold the key",
-      "link": "https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Megalodon is prehistory's largest and most formidable shark, with a mouth as wide as a barn door. Through documentaries, books and films, the idea of a shark large enough to use surfboards as toothpicks has captured the public imagination.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/did-the-megalodon-swim.jpg",
-      "date": "2026-12-21T22:00:01.000Z"
-    },
-    {
-      "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
-      "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Producing fuels and chemicals with renewable electricity could help reduce our dependence on fossil fuels. One way to do this is through electrolysis, a process that uses electricity to drive chemical reactions.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-predicts-how-long-e.jpg",
-      "date": "2026-12-21T21:30:02.000Z"
-    },
-    {
-      "title": "Protein-driven heat response in plants could bolster crop production",
-      "link": "https://phys.org/news/2026-12-protein-driven-response-bolster-crop.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condens",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-driven-heat.jpg",
-      "date": "2026-12-21T21:20:03.000Z"
     },
     {
       "title": "California woman's Doctor Doom collection earns world record",
@@ -532,6 +532,15 @@
       "date": "2026-12-11T08:00:00.000Z"
     },
     {
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bc1/live/937bcdc0-f54c-11f1-a3b0-edb0cfb0b68a.jpg",
+      "date": "2026-12-11T06:02:24.000Z"
+    },
+    {
       "title": "Astronomers discover the first known “disappearing planet”",
       "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -647,15 +656,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
       "image": "",
       "date": "2026-11-22T08:00:00.000Z"
-    },
-    {
-      "title": "It's 80km long, 10km wide and thousands of metres deep. Now, robots are revealing the extraordinarily strange creatures that live in its darkest depths - BBC Wildlife Magazine",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWW8tbGRkNVhreVZoTEkxY2syUmRVc3BVUlBlSWNrbE5iRE1OaVFDVVQxNGxhOFhPU1pIQlpqdk5OU3VXWUxKYndEY282VU5CVnR4cUNmWW1fMmRoc3RtX19qazRHRmhUUWlhZ3lUQTFncU1BRVRzQXpvM2g?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWW8tbGRkNVhreVZoTEkxY2syUmRVc3BVUlBlSWNrbE5iRE1OaVFDVVQxNGxhOFhPU1pIQlpqdk5OU3VXWUxKYndEY282VU5CVnR4cUNmWW1fMmRoc3RtX19qazRHRmhUUWlhZ3lUQTFncU1BRVRzQXpvM2g?oc=5\" target=\"_blank\">It's 80km long, 10km",
-      "image": "",
-      "date": "2026-11-14T08:00:00.000Z"
     }
   ]
 }
