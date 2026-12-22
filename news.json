@@ -1,15 +1,32 @@
 {
-  "updated": "2026-12-22T07:15:58.291Z",
-  "total": 71,
+  "updated": "2026-12-22T09:56:27.030Z",
+  "total": 72,
   "sources": [
-    "BBC · Science & Environment",
     "Phys.org",
+    "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "Google News · Bizarre stories",
-    "Google News · Unusual human stories"
+    "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "El Niño watch: The impacts around the world this week",
+      "link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Niño.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/el-nino-raises-ocean-t.jpg",
+      "date": "2026-12-22T07:40:01.000Z"
+    },
+    {
+      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-19.jpg",
+      "date": "2026-12-22T07:23:27.000Z"
+    },
     {
       "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
       "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
@@ -639,15 +656,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWW8tbGRkNVhreVZoTEkxY2syUmRVc3BVUlBlSWNrbE5iRE1OaVFDVVQxNGxhOFhPU1pIQlpqdk5OU3VXWUxKYndEY282VU5CVnR4cUNmWW1fMmRoc3RtX19qazRHRmhUUWlhZ3lUQTFncU1BRVRzQXpvM2g?oc=5\" target=\"_blank\">It's 80km long, 10km",
       "image": "",
       "date": "2026-11-14T08:00:00.000Z"
-    },
-    {
-      "title": "Kraków, November 7, 2026: A Day of Tragedy, Courage, and Extraordinary Humanity - Smerconish.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0JFdmU5Qi10Y21yeUU4YmtpRlN2V2xCdlJadXRrcXBKeS1mYjE3OXlrdHJTdDlCR0ZrUm9lWDhxb2hOTW5lU1NtWnFKbDZrdTNGMDBsbEVKZkFTMXNOSWpVNGo5UU94SVJDY1ptWmdRdGRpekRMUnJGRkpCdVdPVmJQbmJUY1FTYXBKQmtaRWVPZkFwOG9RQU1mUEk4MXZXNlNpYkd0MHhtM3p3VmtXdDFYaV9Vb2RrdTNoRA?oc=5",
-      "source": "Google News · Unusual human stories",
-      "category": "Human curiosities",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ0JFdmU5Qi10Y21yeUU4YmtpRlN2V2xCdlJadXRrcXBKeS1mYjE3OXlrdHJTdDlCR0ZrUm9lWDhxb2hOTW5lU1NtWnFKbDZrdTNGMDBsbEVKZkFTMXNOSWpVNGo5UU94SVJDY1ptWmdRdGRpekRMUnJGRkpCdVdPVmJQbmJUY1FTYXBKQmtaRWVPZkFwOG9RQU1mUE",
-      "image": "",
-      "date": "2026-11-07T08:00:00.000Z"
     }
   ]
 }
