@@ -1,15 +1,96 @@
 {
-  "updated": "2026-12-21T21:50:09.625Z",
-  "total": 67,
+  "updated": "2026-12-22T01:10:47.216Z",
+  "total": 71,
   "sources": [
+    "BBC · Science & Environment",
     "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "date": "2026-12-22T01:03:42.000Z"
+    },
+    {
+      "title": "New tissue culture method sheds light on how trees make wood",
+      "link": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming si",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-tissue-culture-met-1.jpg",
+      "date": "2026-12-22T00:40:04.000Z"
+    },
+    {
+      "title": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+      "link": "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, t",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mixing-two-elements-ac.jpg",
+      "date": "2026-12-22T00:20:01.000Z"
+    },
+    {
+      "title": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
+      "link": "https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably de",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/glass-capillary-as-a-m-1.jpg",
+      "date": "2026-12-22T00:00:02.000Z"
+    },
+    {
+      "title": "Giant Triceratops skeleton reveals why a healthy adult could be dangerous prey for T. rex",
+      "link": "https://phys.org/news/2026-12-giant-triceratops-skeleton-reveals-healthy.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Even Tyrannosaurus rex did sometimes have reason to fear. Willard, the nickname given to an extraordinary specimen of Triceratops prorsus, one of the largest horned dinosaurs ever scientifically documented, is proof of this. Found in North Dakota (USA) and on ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/life-reconstruction-of.jpg",
+      "date": "2026-12-21T23:00:04.000Z"
+    },
+    {
+      "title": "California mystery fish chorus heard farther north during marine heat wave",
+      "link": "https://phys.org/news/2026-12-california-mystery-fish-chorus-heard.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In the deep blue sea, scientists have detected sounds from a mystery fish species off California. Now, new research led by UC San Diego's Scripps Institution of Oceanography is using these underwater recordings to reveal how the acoustic presence of the unknow",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/california-mystery-fis.jpg",
+      "date": "2026-12-21T22:40:04.000Z"
+    },
+    {
+      "title": "Noise is the hidden ingredient that makes living crystals ripple",
+      "link": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Every living thing is an engine that uses energy to move, grow and organize itself, never settling into thermal equilibrium. Physicists have long wondered whether this nonequilibrium state changes mechanical properties like the way vibrations and sound waves t",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-embryo-crysta.jpg",
+      "date": "2026-12-21T22:20:08.000Z"
+    },
+    {
+      "title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+      "link": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "If you have ever looked closely at a snow crystal, you might have been struck by its intricate, well-defined patterns, hexagonal shape and delicate, symmetrical branches. In a new study published in Communications Engineering, researchers led by a team at Hokk",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-do-snow-crystals-g-1.jpg",
+      "date": "2026-12-21T22:00:04.000Z"
+    },
+    {
+      "title": "Did the megalodon swim as far north as the Arctic? A fossil tooth from more than 100 years ago may hold the key",
+      "link": "https://phys.org/news/2026-12-megalodon-north-arctic-fossil-tooth.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Megalodon is prehistory's largest and most formidable shark, with a mouth as wide as a barn door. Through documentaries, books and films, the idea of a shark large enough to use surfboards as toothpicks has captured the public imagination.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/did-the-megalodon-swim.jpg",
+      "date": "2026-12-21T22:00:01.000Z"
+    },
     {
       "title": "First 100 hours of operation help AI predict long-term wear in electrolyzers",
       "link": "https://phys.org/news/2026-12-hours-ai-term-electrolyzers.html",
@@ -27,42 +108,6 @@
       "snippet": "Science has long debated the purpose of condensates, tiny liquid drops of cellular material, inside plant cells undergoing heat stress. Researchers initially believed their presence was a result of cell damage, but more recent studies have coupled this condens",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-protein-driven-heat.jpg",
       "date": "2026-12-21T21:20:03.000Z"
-    },
-    {
-      "title": "Extinct human relative Homo naledi offers a new clue to the evolution of upright walking",
-      "link": "https://phys.org/news/2026-12-extinct-human-homo-naledi-clue.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Standing upright and walking on two legs is an evolutionary marvel that requires tightly coordinated collaboration between muscles and bones. Billions of people today share this ability, and so did one of our extinct human relatives, Homo naledi. Discovered in",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extinct-human-relative.jpg",
-      "date": "2026-12-21T20:20:06.000Z"
-    },
-    {
-      "title": "Mysterious group of dinosaur-era birds more widespread than thought",
-      "link": "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A group of prehistoric birds that lived alongside the dinosaurs was far more diverse and widespread than previously thought, according to new research published on Dec. 21 in the journal Proceedings of the National Academy of Sciences.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/prehistoric-birds.jpg",
-      "date": "2026-12-21T20:00:16.000Z"
-    },
-    {
-      "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
-      "link": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Ultrastable laser light is essential for applications ranging from high-precision measurements to advanced sensing. A research group led by Chalmers University of Technology in Sweden has now developed a laser system that combines exceptional precision and gre",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-laser-system-on-a.jpg",
-      "date": "2026-12-21T19:30:04.000Z"
-    },
-    {
-      "title": "One AI dreams up next-generation quantum materials, while another screens them",
-      "link": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "\"Errare humanum est (To err is human).\" As expressed in this ancient Roman proverb, the idea that imperfect beings can overcome their limitations through collaboration has now been applied to artificial intelligence (AI)-based materials research. Although indi",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-is-better-than-one-4.jpg",
-      "date": "2026-12-21T18:40:08.000Z"
     },
     {
       "title": "California woman's Doctor Doom collection earns world record",
@@ -144,15 +189,6 @@
       "snippet": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
       "date": "2026-12-20T09:23:15.000Z"
-    },
-    {
-      "title": "Ancient woodland purchase expands nature reserve",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
-      "date": "2026-12-20T07:05:49.000Z"
     },
     {
       "title": "AI can predict your risk of death from just one photo of your face",
