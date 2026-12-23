@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T01:13:48.642Z",
-  "total": 70,
+  "updated": "2026-12-23T03:58:00.342Z",
+  "total": 72,
   "sources": [
     "Phys.org",
     "BBC · Science & Environment",
@@ -9,6 +9,51 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+      "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extre",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/testing-a-net-zero-ene.jpg",
+      "date": "2026-12-23T03:40:01.000Z"
+    },
+    {
+      "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+      "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to i",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
+      "date": "2026-12-23T03:20:02.000Z"
+    },
+    {
+      "title": "Revisits signal serious interest, but motives shape who buys online",
+      "link": "https://phys.org/news/2026-12-revisits-buys-online.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "When people shop online, they rarely move in a straight line. They click on one option, read a few details about the product or service, move to another option, and then almost inevitably return to something they already saw.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/revisits-signal-seriou.jpg",
+      "date": "2026-12-23T01:40:02.000Z"
+    },
+    {
+      "title": "New method patterns water-loving and water-repelling zones on 3D objects",
+      "link": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researcher",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jeonbuk-national-unive-14.jpg",
+      "date": "2026-12-23T01:20:01.000Z"
+    },
+    {
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
+      "date": "2026-12-23T01:19:18.000Z"
+    },
     {
       "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
       "link": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
@@ -62,33 +107,6 @@
       "snippet": "The liquid crystals that beam us the images on our smartphone and television screens may someday be used in an entirely new way to make computers more energy efficient. A team of physicists led by CU Boulder physics professor Ivan Smalyukh has discovered that ",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-phase-of-matter-disc.jpg",
       "date": "2026-12-22T22:00:06.000Z"
-    },
-    {
-      "title": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
-      "link": "https://phys.org/news/2026-12-viruses-crispr-trigger-hidden-defense.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Pseudomonas aeruginosa is an important bacterial pathogen that can cause serious infections—particularly in burn patients and people with cystic fibrosis or weakened immune systems—and is often resistant to antibiotics. As such resistance increases, however, t",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-reveal-new-3.jpg",
-      "date": "2026-12-22T21:50:01.000Z"
-    },
-    {
-      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-      "link": "https://phys.org/news/2026-12-samples-meteorite-im1-interstellar.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "The Galileo Project, an international scientific initiative co-founded by Professor Avi Loeb and Frank H. Laukien in 2021, has announced new results from the study of meteorite CNEOS 2014-01-08 (IM1). In June 2023, an expedition (led by Loeb and coordinated by",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/samples-suggest-that-m.jpg",
-      "date": "2026-12-22T21:40:06.000Z"
-    },
-    {
-      "title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
-      "link": "https://phys.org/news/2026-12-events-year-advance.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2021/extreme-heat.jpg",
-      "date": "2026-12-22T21:40:02.000Z"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
