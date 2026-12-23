@@ -1,14 +1,77 @@
 {
-  "updated": "2026-12-23T13:06:51.038Z",
-  "total": 74,
+  "updated": "2026-12-23T15:56:00.657Z",
+  "total": 75,
   "sources": [
     "Phys.org",
-    "BBC · Science & Environment",
     "UPI · Odd News",
+    "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Schoolgirl's fossil tooth likely came from a steppe mammoth, scientists say",
+      "link": "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A fossilized tooth found on a beach by a Suffolk schoolgirl likely came from a prehistoric steppe mammoth, according to analysis at the University of East Anglia. The fossil was discovered at Covehithe, near Southwold, by 12-year-old Jess Davey of Halesworth i",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/schoolgirls-mammoth-di.jpg",
+      "date": "2026-12-23T15:40:01.000Z"
+    },
+    {
+      "title": "Tracing how vanished oceans left their mark in Earth's mantle",
+      "link": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Ancient oceans may have left a lasting mark deep within Earth, shaping both magma production and mineral deposits. In a new review, Professor Wan Bo and colleagues at the Institute of Geology and Geophysics of the Chinese Academy of Sciences (IGGCAS) trace thi",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-traces-how-v.jpg",
+      "date": "2026-12-23T15:20:03.000Z"
+    },
+    {
+      "title": "Kitten rescued after 24 hours stranded in tree",
+      "link": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4271798038062/2026/i/17980381564600/v1.5/Kitten-rescued-after-24-hours-stranded-in-tree.jpg\"> Firefighters in England responded to a neighborhood to rescue a young kitten that climbed high up in a tree and became strand",
+      "image": "https://cdnph.upi.com/ph/st/th/4271798038062/2026/i/17980381564600/v1.5/Kitten-rescued-after-24-hours-stranded-in-tree.jpg",
+      "date": "2026-12-23T15:03:33.000Z"
+    },
+    {
+      "title": "Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title",
+      "link": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "European mistletoe (Viscum album) has been awarded a Guinness World Records title for possessing the largest genome ever sequenced and assembled at chromosome scale. The record recognizes a landmark achievement made possible by the exceptional DNA sequencing a",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/let-it-grow-let-it-gro.jpg",
+      "date": "2026-12-23T14:45:30.000Z"
+    },
+    {
+      "title": "Cheated male birds spy on their neighbors more often",
+      "link": "https://phys.org/news/2026-12-male-birds-spy-neighbors.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Curious neighbors are not exclusive to humans: Birds, too, gather information about their surroundings by visiting the nesting sites of other members of their species. In doing so, they collect information that can influence their future reproductive strategie",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/behavioral-ecology-che-1.jpg",
+      "date": "2026-12-23T14:20:06.000Z"
+    },
+    {
+      "title": "Look: Calf's sinkhole rescue leads to underground cave discovery in Tenn.",
+      "link": "https://www.upi.com/Odd_News/2026/12/23/calf-rescue-sinkhole-cave-system/3791798033938/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3791798033938/2026/i/17980340936246/v1.5/Calfs-sinkhole-rescue-leads-to-underground-cave-discovery-in-Tenn.jpg\"> A calf's unexpected trip into a Tennessee sinkhole led rescuers to an unexpected discovery: a previously-u",
+      "image": "https://cdnph.upi.com/ph/st/th/3791798033938/2026/i/17980340936246/v1.5/Calfs-sinkhole-rescue-leads-to-underground-cave-discovery-in-Tenn.jpg",
+      "date": "2026-12-23T13:55:37.000Z"
+    },
+    {
+      "title": "Canada's hidden snow drought: Is winter disappearing in the Great White North?",
+      "link": "https://phys.org/news/2026-12-canada-hidden-drought-winter-great.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In recent days, heavy snowfall has blanketed parts of Canada, with blizzards in Newfoundland, Alberta, Saskatchewan and Nova Scotia. However, our analysis shows that many Canadian cities have received notably less snow than usual this winter.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/canada.jpg",
+      "date": "2026-12-23T13:20:03.000Z"
+    },
     {
       "title": "Modular self-assembly of giant braided molecular architectures from torus links",
       "link": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html",
@@ -73,24 +136,6 @@
       "date": "2026-12-23T03:20:02.000Z"
     },
     {
-      "title": "Revisits signal serious interest, but motives shape who buys online",
-      "link": "https://phys.org/news/2026-12-revisits-buys-online.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "When people shop online, they rarely move in a straight line. They click on one option, read a few details about the product or service, move to another option, and then almost inevitably return to something they already saw.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/revisits-signal-seriou.jpg",
-      "date": "2026-12-23T01:40:02.000Z"
-    },
-    {
-      "title": "New method patterns water-loving and water-repelling zones on 3D objects",
-      "link": "https://phys.org/news/2026-12-method-patterns-repelling-zones-3d.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Fog harvesting uses specially engineered surfaces to obtain fresh water from tiny droplets suspended in air. However, designing efficient water-collecting surfaces with complex three-dimensional structures remains challenging. To address this issue, researcher",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jeonbuk-national-unive-14.jpg",
-      "date": "2026-12-23T01:20:01.000Z"
-    },
-    {
       "title": "SpaceX completes first full recovery of Starship rocket",
       "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -98,24 +143,6 @@
       "snippet": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
       "date": "2026-12-23T01:19:18.000Z"
-    },
-    {
-      "title": "Fossils help explain why cave bear bones piled up in Iberian caves",
-      "link": "https://phys.org/news/2026-12-fossils-cave-bones-piled-iberian.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Cave bears inhabited much of Europe for hundreds of thousands of years, leaving abundant fossil remains in numerous caves. But why did so many of their skeletons accumulate in certain caves? Did the bears die during hibernation or become accidentally trapped, ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/cave-bear.jpg",
-      "date": "2026-12-23T00:20:01.000Z"
-    },
-    {
-      "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
-      "link": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/leiden-astronomers-we.jpg",
-      "date": "2026-12-22T23:40:04.000Z"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -458,24 +485,6 @@
       "snippet": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes driv",
       "image": "",
       "date": "2026-12-17T11:43:09.000Z"
-    },
-    {
-      "title": "Watch: Moose fight interrupted by Christmas light entanglement",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/alaska-moose-fight-christmas-lights/2951797442465/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2951797442465/2026/i/17974426519534/v1.5/Moose-fight-interrupted-by-Christmas-light-entanglement.jpg\"> A tussle between two bull moose in an Alaska family's yard came to a temporary halt when one of the animals got tang",
-      "image": "https://cdnph.upi.com/ph/st/th/2951797442465/2026/i/17974426519534/v1.5/Moose-fight-interrupted-by-Christmas-light-entanglement.jpg",
-      "date": "2026-12-16T17:38:07.000Z"
-    },
-    {
-      "title": "Man's anniversary numbers earn him a $50,000 lottery prize",
-      "link": "https://www.upi.com/Odd_News/2026/12/16/lotto-maryland-lottery-anniversary-numbers/4311797441979/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg\"> A Maryland man used his wedding anniversary date as lottery numbers and ended up winning $50,000",
-      "image": "https://cdnph.upi.com/ph/st/th/4311797441979/2026/upi/2ced42b55e8e5c6a21d0cd29af09db99/v1.5/Mans-anniversary-numbers-earn-him-a-50000-lottery-prize.jpg",
-      "date": "2026-12-16T17:28:01.000Z"
     },
     {
       "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
