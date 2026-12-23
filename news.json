@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-23T09:57:08.455Z",
-  "total": 72,
+  "updated": "2026-12-23T13:06:51.038Z",
+  "total": 74,
   "sources": [
-    "BBC · Science & Environment",
     "Phys.org",
+    "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Modular self-assembly of giant braided molecular architectures from torus links",
+      "link": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "The structural intricacy of braided handicrafts on the macroscale has inspired scientists to design topologically entangled supramolecular architectures at the molecular level. These three-dimensional braided molecular structures may offer hollow cavities and ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/modular-self-assembly.jpg",
+      "date": "2026-12-23T13:00:05.000Z"
+    },
+    {
+      "title": "Japan's public statues reveal the politics behind national heroes",
+      "link": "https://phys.org/news/2026-12-japan-statues-reveal-politics-national.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Public statues are familiar features of parks, squares and streets, but the stories they tell about the past are rarely neutral. Monuments to historical figures can present simplified accounts of national history as if they were settled fact. In his article pu",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/japans-public-statues.jpg",
+      "date": "2026-12-23T12:40:03.000Z"
+    },
+    {
+      "title": "Pakistan's expanding urban sprawl threatens sea turtle nests",
+      "link": "https://phys.org/news/2026-12-pakistan-urban-sprawl-threatens-sea.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In the black of night, dozens of tiny turtles shuffle toward the sea across Pakistan's sandy southern shoreline, part of a journey repeated each winter that is increasingly under threat from expanding urban areas.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/urban-expansion-from-k.jpg",
+      "date": "2026-12-23T12:00:06.000Z"
+    },
+    {
+      "title": "Fish responders: How biologists saved a tiny endangered species after the Palisades Fire",
+      "link": "https://phys.org/news/2026-12-fish-biologists-tiny-endangered-species.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Renters and homeowners weren't the only residents seeking resettlement after the 2025 wildfires. The endangered northern tidewater goby's modest Topanga home was also badly damaged during the Palisades Fire, and forthcoming winter storms further threatened to ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fish-responders-how-bi.jpg",
+      "date": "2026-12-23T12:00:03.000Z"
+    },
     {
       "title": "Mistletoe claims world record for its super-sized genome",
       "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
@@ -80,24 +116,6 @@
       "snippet": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/leiden-astronomers-we.jpg",
       "date": "2026-12-22T23:40:04.000Z"
-    },
-    {
-      "title": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
-      "link": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Millipedes larger than crocodiles (Arthropleura) and dragonflies with wingspans like those of seagulls (Meganeura) inhabited Earth between 360 million and 300 million years ago. These and other giant arthropods—ancestors of today's insects, spiders and crustac",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-carboniferous-ar.jpg",
-      "date": "2026-12-22T23:00:04.000Z"
-    },
-    {
-      "title": "A metal-free organic phosphor's blue glow fades on a microsecond scale",
-      "link": "https://phys.org/news/2026-12-metal-free-phosphor-blue-microsecond.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A simple molecular design rule, discovered by a research team led by University of Michigan Engineering and Ajou University, yielded a blue, metal-free organic phosphor able to fade within microseconds.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/left-the-chemical-stru.jpg",
-      "date": "2026-12-22T22:30:01.000Z"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
