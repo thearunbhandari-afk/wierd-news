@@ -1,14 +1,40 @@
 {
-  "updated": "2026-12-23T21:47:48.598Z",
-  "total": 74,
+  "updated": "2026-12-24T01:11:00.946Z",
+  "total": 72,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
     "BBC · Science & Environment",
-    "ScienceDaily · Strange & Offbeat",
-    "Google News · Bizarre stories"
+    "ScienceDaily · Strange & Offbeat"
   ],
   "items": [
+    {
+      "title": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+      "link": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and re",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
+      "date": "2026-12-23T23:20:02.000Z"
+    },
+    {
+      "title": "'Bobwhite!' Male quail put an individual twist on their namesake call",
+      "link": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "The bobwhite quail is known for the piercing \"bob-white\" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discovered that each is unique to the individual. And that could help wildlife managers",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/bobwhite-this-quail-th-1.jpg",
+      "date": "2026-12-23T22:40:03.000Z"
+    },
+    {
+      "title": "Ice Age remains reveal life at La Garma, from butchering animals to keeping house",
+      "link": "https://phys.org/news/2026-12-ice-age-reveal-life-la.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelli",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ice-age-remains-reveal.jpg",
+      "date": "2026-12-23T22:00:01.000Z"
+    },
     {
       "title": "'Bat-friendly' amber lighting may not be so bat-friendly after all",
       "link": "https://phys.org/news/2026-12-friendly-amber.html",
@@ -89,24 +115,6 @@
       "snippet": "Over 1,000 years ago, the ancient Moche of Peru painted an elaborate burial ceremony on pottery vessels. One of the figures, the Kneeler, was long thought to be exclusively male; a new study now finds that the figure transforms over time from a male warrior in",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-moche-pottery.jpg",
       "date": "2026-12-23T17:00:01.000Z"
-    },
-    {
-      "title": "Drought-tolerant variants discovered in Amazonian cacao trees",
-      "link": "https://phys.org/news/2026-12-drought-tolerant-variants-amazonian-cacao.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Cacao trees on farms have a limited ability to adapt to our changing climate and, at the same time, are being attacked by persistent diseases. These two factors have caused a global shortage of cacao seeds—the unique and valuable ingredient needed to make choc",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chocolate-threatened-b.jpg",
-      "date": "2026-12-23T16:40:04.000Z"
-    },
-    {
-      "title": "Tiny quantum device turns hidden shifts in light into visible images",
-      "link": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-quantum-light-sys.jpg",
-      "date": "2026-12-23T16:40:02.000Z"
     },
     {
       "title": "Kitten rescued after 24 hours stranded in tree",
@@ -559,15 +567,6 @@
       "date": "2026-12-13T00:55:40.000Z"
     },
     {
-      "title": "Researchers stunned as shark vomits up bizarre land animal never expected at sea in world-first discovery – but how did it catch and swallow it? - BBC Wildlife Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvMEQydw?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvME",
-      "image": "",
-      "date": "2026-12-11T08:00:00.000Z"
-    },
-    {
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -640,15 +639,6 @@
       "date": "2026-12-03T14:58:39.000Z"
     },
     {
-      "title": "Tesco Clubcard gives criminals away after police dog makes bizarre discovery - Daily Record",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBngFBVV95cUxPNVgyRFVra25ndVRGZDVaV1N4cVRzY0dnaFo5SUd1TS1fNDFvTmM4WVd5MjdJaUhlbWkxOW52cFFWWnlvaE9Ud2VMOVFjQktNNmtpMjZpeDJWWTEweGpxRzBibXdocnlKTTBjV0JjQU1FaXVkNEVGVUViVnhuamZ4ek5BUzVldUEzRzBYT0twc1o0b3NWUkZsRDVveG5jdw?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBng",
-      "image": "",
-      "date": "2026-12-03T08:00:00.000Z"
-    },
-    {
       "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -665,15 +655,6 @@
       "snippet": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medica",
       "image": "",
       "date": "2026-12-01T10:21:03.000Z"
-    },
-    {
-      "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
-      "image": "",
-      "date": "2026-11-22T08:00:00.000Z"
     }
   ]
 }
