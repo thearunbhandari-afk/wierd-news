@@ -1,15 +1,60 @@
 {
-  "updated": "2026-12-24T13:06:25.007Z",
-  "total": 74,
+  "updated": "2026-12-24T15:55:49.393Z",
+  "total": 75,
   "sources": [
-    "UPI · Odd News",
     "Phys.org",
+    "UPI · Odd News",
     "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "link": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg",
+      "date": "2026-12-24T15:40:01.000Z"
+    },
+    {
+      "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+      "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other ma",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/looking-to-the-stars-r.jpg",
+      "date": "2026-12-24T14:00:03.000Z"
+    },
+    {
+      "title": "NORAD tracks Santa Claus' journey for a 71st year",
+      "link": "https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2141798119139/2026/i/17981193195010/v1.5/NORAD-tracks-Santa-Claus-journey-for-a-71st-year.jpg\"> The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey ac",
+      "image": "https://cdnph.upi.com/ph/st/th/2141798119139/2026/i/17981193195010/v1.5/NORAD-tracks-Santa-Claus-journey-for-a-71st-year.jpg",
+      "date": "2026-12-24T13:37:30.000Z"
+    },
+    {
+      "title": "Car mileage numbers earn Va. man a $100,000 lottery prize",
+      "link": "https://www.upi.com/Odd_News/2026/12/24/lotto-virginia-lottery-mileage-pick-5/4181798118692/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg\"> A Virginia man used the mileage on his car when he chose his numbers for a Pick 5 lottery drawing",
+      "image": "https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg",
+      "date": "2026-12-24T13:26:25.000Z"
+    },
+    {
+      "title": "Watch: Squirrel spotted eating slice of pizza in Ontario tree",
+      "link": "https://www.upi.com/Odd_News/2026/12/24/canada-squirrel-pizza-hamilton-ontario/9091798117721/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9091798117721/2026/i/17981179529529/v1.5/Squirrel-spotted-eating-slice-of-pizza-in-Ontario-tree.jpg\"> An Ontario man captured video when he spotted a squirrel sitting in a tree and enjoying an unusual lunch -- an entire",
+      "image": "https://cdnph.upi.com/ph/st/th/9091798117721/2026/i/17981179529529/v1.5/Squirrel-spotted-eating-slice-of-pizza-in-Ontario-tree.jpg",
+      "date": "2026-12-24T13:12:57.000Z"
+    },
     {
       "title": "Watch: Japanese robot solves Rubik's cube in .081 seconds",
       "link": "https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/",
@@ -108,15 +153,6 @@
       "snippet": "Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solution. The resulting hydrates incorporate ",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/co2-captured-by-amines.jpg",
       "date": "2026-12-23T20:00:10.000Z"
-    },
-    {
-      "title": "Tuning tin film thickness helps convert electron spin into electrical signals",
-      "link": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-magnetic-spin-on-the.jpg",
-      "date": "2026-12-23T19:40:08.000Z"
     },
     {
       "title": "Look: Central Florida Zoo introduces Micco, second orphaned Florida panther",
@@ -407,24 +443,6 @@
       "date": "2026-12-18T14:31:36.000Z"
     },
     {
-      "title": "One escaped capybara found, one still missing in Thailand",
-      "link": "https://www.upi.com/Odd_News/2026/12/18/thailand-two-escaped-capybaras-one-still-missing/9241797602675/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg\"> A rescue organization in Thailand said one capybara on the loose since Wednesday has been found, while another rema",
-      "image": "https://cdnph.upi.com/ph/st/th/9241797602675/2026/i/17976028666022/v1.5/One-escaped-capybara-found-one-still-missing-in-Thailand.jpg",
-      "date": "2026-12-18T14:08:23.000Z"
-    },
-    {
-      "title": "Watch: Sea lion hits California highway, lounges on outdoor couch",
-      "link": "https://www.upi.com/Odd_News/2026/12/18/sea-lion-california-brentwood/3011797601914/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg\"> A California sea lion visited a busy highway and lounged on an outdoor couch in a Brentwood yard before being take",
-      "image": "https://cdnph.upi.com/ph/st/th/3011797601914/2026/i/17976022033271/v1.5/Sea-lion-hits-California-highway-lounges-on-outdoor-couch.jpg",
-      "date": "2026-12-18T13:57:43.000Z"
-    },
-    {
       "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -459,15 +477,6 @@
       "snippet": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
       "image": "",
       "date": "2026-12-18T04:27:59.000Z"
-    },
-    {
-      "title": "Overdue book returned to Maine library after nearly 20 years",
-      "link": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg\"> A public library in Maine said there will be no late fees levied against the patron who recently returned a boo",
-      "image": "https://cdnph.upi.com/ph/st/th/9971797529687/2026/i/17975303282857/v1.5/Overdue-book-returned-to-Maine-library-after-nearly-20-years.jpg",
-      "date": "2026-12-17T17:59:17.000Z"
     },
     {
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
