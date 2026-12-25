@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-25T15:51:06.432Z",
-  "total": 65,
+  "updated": "2026-12-25T18:53:55.351Z",
+  "total": 66,
   "sources": [
-    "UPI · Odd News",
     "Phys.org",
+    "UPI · Odd News",
     "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "link": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the jo",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-bones-suggest.jpg",
+      "date": "2026-12-25T17:20:01.000Z"
+    },
     {
       "title": "Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis",
       "link": "https://www.upi.com/Odd_News/2026/12/24/minneapolis-christmas-poo-poo-pee-pee-house/3521798129845/",
