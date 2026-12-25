@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T18:53:55.351Z",
-  "total": 66,
+  "updated": "2026-12-25T21:44:16.787Z",
+  "total": 67,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
@@ -10,6 +10,15 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "link": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-tiny-ho.jpg",
+      "date": "2026-12-25T20:20:01.000Z"
+    },
     {
       "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
       "link": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
