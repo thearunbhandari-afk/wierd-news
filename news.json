@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-24T21:46:05.104Z",
+  "updated": "2026-12-25T01:12:44.915Z",
   "total": 67,
   "sources": [
     "UPI · Odd News",
     "Phys.org",
     "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
-    "Google News · Bizarre stories"
+    "Google News · Bizarre stories",
+    "Google News · Unusual human stories"
   ],
   "items": [
     {
@@ -143,15 +144,6 @@
       "snippet": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
       "date": "2026-12-23T06:00:05.000Z"
-    },
-    {
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
-      "date": "2026-12-23T01:19:18.000Z"
     },
     {
       "title": "A bizarre contagious cancer is spreading from fish to fish",
@@ -521,6 +513,15 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
+      "image": "",
+      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
