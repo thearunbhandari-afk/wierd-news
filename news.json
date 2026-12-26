@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:56:10.102Z",
+  "updated": "2026-12-26T15:41:17.169Z",
   "total": 67,
   "sources": [
     "Phys.org",
@@ -10,6 +10,15 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+      "link": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/honeybees-maintain-coo.jpg",
+      "date": "2026-12-26T13:00:01.000Z"
+    },
     {
       "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
       "link": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
@@ -54,15 +63,6 @@
       "snippet": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg",
       "date": "2026-12-24T15:40:01.000Z"
-    },
-    {
-      "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
-      "link": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other ma",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/looking-to-the-stars-r.jpg",
-      "date": "2026-12-24T14:00:03.000Z"
     },
     {
       "title": "NORAD tracks Santa Claus' journey for a 71st year",
