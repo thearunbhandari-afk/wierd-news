@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-26T21:41:31.339Z",
+  "updated": "2026-12-27T01:09:23.413Z",
   "total": 66,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
     "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
+    "Google News · Unusual human stories",
     "Google News · Bizarre stories"
   ],
   "items": [
@@ -487,15 +488,6 @@
       "date": "2026-12-13T00:55:40.000Z"
     },
     {
-      "title": "Researchers stunned as shark vomits up bizarre land animal never expected at sea in world-first discovery – but how did it catch and swallow it? - BBC Wildlife Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvMEQydw?oc=5",
-      "source": "Google News · Bizarre stories",
-      "category": "Curious stories",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvME",
-      "image": "",
-      "date": "2026-12-11T08:00:00.000Z"
-    },
-    {
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -512,6 +504,15 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
+      "image": "",
+      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
