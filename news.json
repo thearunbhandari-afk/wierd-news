@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-27T15:41:57.525Z",
+  "updated": "2026-12-27T18:52:03.247Z",
   "total": 66,
   "sources": [
+    "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Phys.org",
     "UPI · Odd News",
-    "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "The mummy’s curse may be real, but it’s not supernatural",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practic",
+      "image": "",
+      "date": "2026-12-27T15:58:36.000Z"
+    },
     {
       "title": "Rise in rare bird sightings part of climate change",
       "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
@@ -575,15 +584,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBng",
       "image": "",
       "date": "2026-12-03T08:00:00.000Z"
-    },
-    {
-      "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photogr",
-      "image": "",
-      "date": "2026-12-02T12:58:22.000Z"
     },
     {
       "title": "Scientists discover how Viagra may help stop cancer from spreading",
