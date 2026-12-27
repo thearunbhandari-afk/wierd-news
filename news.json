@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-27T07:01:58.305Z",
+  "updated": "2026-12-27T09:48:22.557Z",
   "total": 67,
   "sources": [
+    "BBC · Science & Environment",
     "Phys.org",
     "UPI · Odd News",
-    "BBC · Science & Environment",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Rise in rare bird sightings part of climate change",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg",
+      "date": "2026-12-27T07:08:19.000Z"
+    },
     {
       "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
       "link": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
@@ -225,15 +234,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg\"> A loose emu spotted wandering through a Kentucky town was successfully captured in a multi-agency operation, and officia",
       "image": "https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg",
       "date": "2026-12-22T13:43:50.000Z"
-    },
-    {
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
-      "date": "2026-12-22T11:04:36.000Z"
     },
     {
       "title": "This bacteria-powered computer gets more powerful as it grows",
