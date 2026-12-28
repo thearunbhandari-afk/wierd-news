@@ -1,15 +1,69 @@
 {
-  "updated": "2026-12-28T13:10:48.912Z",
-  "total": 68,
+  "updated": "2026-12-28T15:56:28.679Z",
+  "total": 69,
   "sources": [
     "Phys.org",
+    "UPI · Odd News",
     "Google News · Unusual human stories",
     "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
-    "UPI · Odd News",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
+      "link": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/more-than-70-of-the-ra.jpg",
+      "date": "2026-12-28T15:20:02.000Z"
+    },
+    {
+      "title": "Routine gas station stop leads to $500,000 lottery prize",
+      "link": "https://www.upi.com/Odd_News/2026/12/28/lotto-ohio-lottery-gas-station-stop/6491798470174/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6491798470174/2026/i/17984702609752/v1.5/Routine-gas-station-stop-leads-to-500000-lottery-prize.jpg\"> An Ohio man said what began as a routine stop at a gas station ended with a $500,000 prize from a scratch-off lottery",
+      "image": "https://cdnph.upi.com/ph/st/th/6491798470174/2026/i/17984702609752/v1.5/Routine-gas-station-stop-leads-to-500000-lottery-prize.jpg",
+      "date": "2026-12-28T15:04:43.000Z"
+    },
+    {
+      "title": "Look: Stranded dolphin rescued from beach in England",
+      "link": "https://www.upi.com/Odd_News/2026/12/28/RNLI-Hoylake-dolphin-beach-rescue/4041798468906/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4041798468906/2026/i/17984690298331/v1.5/Stranded-dolphin-rescued-from-beach-in-England.jpg\"> Maritime rescuers in Britain came to the rescue of a stranded dolphin found on a River Dee beach in Merseyside, England.",
+      "image": "https://cdnph.upi.com/ph/st/th/4041798468906/2026/i/17984690298331/v1.5/Stranded-dolphin-rescued-from-beach-in-England.jpg",
+      "date": "2026-12-28T14:44:27.000Z"
+    },
+    {
+      "title": "Look: Dog rescued from abandoned well in New Jersey",
+      "link": "https://www.upi.com/Odd_News/2026/12/28/dog-well-Chester-New-Jersey-rescue/9561798467118/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9561798467118/2026/i/17984672034255/v1.5/Dog-rescued-from-abandoned-well-in-New-Jersey.jpg\"> Firefighters in New Jersey came to the rescue of a dog that went walking in a field and fell into a 40-foot-deep abandoned wel",
+      "image": "https://cdnph.upi.com/ph/st/th/9561798467118/2026/i/17984672034255/v1.5/Dog-rescued-from-abandoned-well-in-New-Jersey.jpg",
+      "date": "2026-12-28T14:14:58.000Z"
+    },
+    {
+      "title": "Watch: Swimming elephant rescued from the sea in Sri Lanka",
+      "link": "https://www.upi.com/Odd_News/2026/12/28/srilanka-elephant-rescue-sri-lanka-navy/4301798465616/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4301798465616/2026/i/17984658901410/v1.5/Swimming-elephant-rescued-from-the-sea-in-Sri-Lanka.jpg\"> The Sri Lanka Navy conducted an unusual rescue operation involving an elephant that wandered out to sea and was struggli",
+      "image": "https://cdnph.upi.com/ph/st/th/4301798465616/2026/i/17984658901410/v1.5/Swimming-elephant-rescued-from-the-sea-in-Sri-Lanka.jpg",
+      "date": "2026-12-28T13:52:13.000Z"
+    },
+    {
+      "title": "Watch: Idaho man dons boxing gloves, bursts 747 balloons in one minute",
+      "link": "https://www.upi.com/Odd_News/2026/12/28/guinness-world-records-david-rush-balloons-boxing-gloves/2471798464444/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2471798464444/2026/i/17984646003530/v1.5/Idaho-man-dons-boxing-gloves-bursts-747-balloons-in-one-minute.jpg\"> An Idaho man recaptured a Guinness World Records title by bursting 747 balloons with his fists in one minute ",
+      "image": "https://cdnph.upi.com/ph/st/th/2471798464444/2026/i/17984646003530/v1.5/Idaho-man-dons-boxing-gloves-bursts-747-balloons-in-one-minute.jpg",
+      "date": "2026-12-28T13:32:26.000Z"
+    },
     {
       "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
       "link": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
@@ -299,24 +353,6 @@
       "date": "2026-12-21T17:03:01.000Z"
     },
     {
-      "title": "Watch: Man throws table tennis ball into a cup from 53 feet away",
-      "link": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1291797863254/2026/i/17978634113335/v1.5/Man-throws-table-tennis-ball-into-a-cup-from-53-feet-away.jpg\"> A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a dista",
-      "image": "https://cdnph.upi.com/ph/st/th/1291797863254/2026/i/17978634113335/v1.5/Man-throws-table-tennis-ball-into-a-cup-from-53-feet-away.jpg",
-      "date": "2026-12-21T14:30:58.000Z"
-    },
-    {
-      "title": "Watch: Chimpanzee escapes Washington sanctuary, crosses highway",
-      "link": "https://www.upi.com/Odd_News/2026/12/21/escaped-chimp-chimpanzee-sanctaury-northwest-washington/2581797862531/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2581797862531/2026/i/17978627706523/v1.5/Chimpanzee-escapes-Washington-sanctuary-crosses-highway.jpg\"> A primate sanctuary in Washington confirmed a chimpanzee escaped the facility and walked across a highway before ret",
-      "image": "https://cdnph.upi.com/ph/st/th/2581797862531/2026/i/17978627706523/v1.5/Chimpanzee-escapes-Washington-sanctuary-crosses-highway.jpg",
-      "date": "2026-12-21T14:19:49.000Z"
-    },
-    {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -360,33 +396,6 @@
       "snippet": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to",
       "image": "",
       "date": "2026-12-19T04:11:40.000Z"
-    },
-    {
-      "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
-      "link": "https://www.upi.com/Odd_News/2026/12/18/chicago-midway-airport-mysterious-object/1901797613937/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg\"> The flight crew of a plane preparing to land in Chicago reported spotting a mysterious and \"",
-      "image": "https://cdnph.upi.com/ph/st/th/1901797613937/2026/upi/85771c104d7c6e9039a87f0cc183b302/v1.5/Pilots-spot-mysterious-large-object-in-the-sky-over-Chicago.jpg",
-      "date": "2026-12-18T17:16:01.000Z"
-    },
-    {
-      "title": "Woman wins $100,000 lottery prize while Christmas shopping",
-      "link": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg\"> An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a ",
-      "image": "https://cdnph.upi.com/ph/st/th/7911797613398/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-while-Christmas-shopping.jpg",
-      "date": "2026-12-18T17:04:45.000Z"
-    },
-    {
-      "title": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
-      "link": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg\"> An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than ",
-      "image": "https://cdnph.upi.com/ph/st/th/2961797609032/2026/i/17976093647986/v1.5/Gallstone-Christmas-tree-draws-attention-at-Taiwan-hospital.jpg",
-      "date": "2026-12-18T15:56:46.000Z"
     },
     {
       "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
