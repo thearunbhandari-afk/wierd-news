@@ -1,7 +1,8 @@
 {
-  "updated": "2026-12-28T04:05:02.363Z",
-  "total": 66,
+  "updated": "2026-12-28T07:36:51.164Z",
+  "total": 68,
   "sources": [
+    "Google News · Unusual human stories",
     "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Phys.org",
@@ -9,6 +10,15 @@
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Human towers, an activity for ordinary people doing extraordinary things — together - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80VFhFNzU1Tm90bEE4RDJrel94VGFLd3F6UUFtbmk5MG9zX3cxbE1odUIxRHM1UGhyOWp0RXNXbFNELWRIUTFKZzJ5YS01RkpkSzY1Z0oxbnNrQUhIU2kwdl9reTBrSWoteG4yUzF4QmRUaDA4bDBkcw?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE80VFhFNzU1Tm90bEE4RDJrel94VGFLd3F6UUFtbmk5MG9zX3cxbE1odUIxRHM1UGhyOWp0RXNXbFNELWRIUTFKZzJ5YS01RkpkSzY1Z0oxbnNrQUhIU2kwdl9reTBrSWoteG4yUzF4QmRUaDA4bDBkcw?oc=5\" target=\"_blank\">Human towers, an activity",
+      "image": "",
+      "date": "2026-12-28T00:30:20.000Z"
+    },
     {
       "title": "The mummy’s curse may be real, but it’s not supernatural",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
@@ -521,6 +531,15 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
+      "image": "",
+      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
