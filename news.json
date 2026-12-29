@@ -1,15 +1,51 @@
 {
-  "updated": "2026-12-29T15:56:22.658Z",
+  "updated": "2026-12-29T19:00:16.645Z",
   "total": 69,
   "sources": [
+    "ScienceDaily · Strange & Offbeat",
     "UPI · Odd News",
     "Phys.org",
-    "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentia",
+      "image": "",
+      "date": "2026-12-29T16:28:00.000Z"
+    },
+    {
+      "title": "Watch: Virginia zoo seeks help naming newborn pygmy hippo",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/metro-richmond-zoo-pygmy-hippo-baby-name/6641798561038/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6641798561038/2026/i/17985612309999/v1.5/Virginia-zoo-seeks-help-naming-newborn-pygmy-hippo.jpg\"> The Metro Richmond Zoo in Virginia is asking the public for help naming its newest arrival: a male pygmy hippo.",
+      "image": "https://cdnph.upi.com/ph/st/th/6641798561038/2026/i/17985612309999/v1.5/Virginia-zoo-seeks-help-naming-newborn-pygmy-hippo.jpg",
+      "date": "2026-12-29T16:21:04.000Z"
+    },
+    {
+      "title": "Man collects $300,000 lottery prize 8 years after $1M win",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/lotto-ohio-lottery-second-big-jackpot-8-years/3761798560295/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3761798560295/2026/i/17985603768734/v1.5/Man-collects-300000-lottery-prize-8-years-after-1M-win.jpg\"> An Ohio man scored a $300,000 prize from a scratch-off lottery ticket just eight years after collecting a $1 million ",
+      "image": "https://cdnph.upi.com/ph/st/th/3761798560295/2026/i/17985603768734/v1.5/Man-collects-300000-lottery-prize-8-years-after-1M-win.jpg",
+      "date": "2026-12-29T16:06:58.000Z"
+    },
+    {
+      "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+      "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the align",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-impression-of-2.jpg",
+      "date": "2026-12-29T16:00:10.000Z"
+    },
     {
       "title": "Baby born aboard plane offered 18 years of free flights",
       "link": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
@@ -101,13 +137,13 @@
       "date": "2026-12-29T13:20:02.000Z"
     },
     {
-      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-      "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg",
-      "date": "2026-12-28T21:00:01.000Z"
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in",
+      "image": "",
+      "date": "2026-12-29T08:02:30.000Z"
     },
     {
       "title": "Letter mailed in 1967 finally arrives at Toronto address",
@@ -324,24 +360,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5511797951939/2026/i/17979521477464/v1.5/Loose-pig-dubbed-Yogurt-by-California-deputies.jpg\"> Authorities in California are trying to find the owner of a loose pig wandering in Bellflower, a city in Los Angeles County.",
       "image": "https://cdnph.upi.com/ph/st/th/5511797951939/2026/i/17979521477464/v1.5/Loose-pig-dubbed-Yogurt-by-California-deputies.jpg",
       "date": "2026-12-22T15:09:24.000Z"
-    },
-    {
-      "title": "Watch: Stranded dog rescued from canal bed in Texas",
-      "link": "https://www.upi.com/Odd_News/2026/12/22/el-paso-canal-bed-basset-hound/4901797951560/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg\"> Authorities in Texas rescued a basset hound that wandered into a canal bed and was unable to find his way out without help.",
-      "image": "https://cdnph.upi.com/ph/st/th/4901797951560/2026/i/17979516894188/v1.5/Stranded-dog-rescued-from-canal-bed-in-Texas.jpg",
-      "date": "2026-12-22T15:01:53.000Z"
-    },
-    {
-      "title": "Watch: Deaf cat named Donut is the loudest in the world",
-      "link": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-records-loudest-cat/8321797948063/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8321797948063/2026/i/17979481931345/v1.5/Deaf-cat-named-Donut-is-the-loudest-in-the-world.jpg\"> A British couple's deaf cat, named Donut, is officially the loudest in the world, with a meow that was officially measured ",
-      "image": "https://cdnph.upi.com/ph/st/th/8321797948063/2026/i/17979481931345/v1.5/Deaf-cat-named-Donut-is-the-loudest-in-the-world.jpg",
-      "date": "2026-12-22T14:03:49.000Z"
     },
     {
       "title": "This bacteria-powered computer gets more powerful as it grows",
@@ -596,15 +614,6 @@
       "date": "2026-12-04T04:21:49.000Z"
     },
     {
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others pe",
-      "image": "",
-      "date": "2026-12-03T14:58:39.000Z"
-    },
-    {
       "title": "Tesco Clubcard gives criminals away after police dog makes bizarre discovery - Daily Record",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBngFBVV95cUxPNVgyRFVra25ndVRGZDVaV1N4cVRzY0dnaFo5SUd1TS1fNDFvTmM4WVd5MjdJaUhlbWkxOW52cFFWWnlvaE9Ud2VMOVFjQktNNmtpMjZpeDJWWTEweGpxRzBibXdocnlKTTBjV0JjQU1FaXVkNEVGVUViVnhuamZ4ek5BUzVldUEzRzBYT0twc1o0b3NWUkZsRDVveG5jdw?oc=5",
       "source": "Google News · Bizarre stories",
@@ -612,15 +621,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBng",
       "image": "",
       "date": "2026-12-03T08:00:00.000Z"
-    },
-    {
-      "title": "Scientists discover how Viagra may help stop cancer from spreading",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medica",
-      "image": "",
-      "date": "2026-12-01T10:21:03.000Z"
     },
     {
       "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
