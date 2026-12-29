@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-29T09:58:45.314Z",
-  "total": 67,
+  "updated": "2026-12-29T13:05:01.052Z",
+  "total": 65,
   "sources": [
     "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
-    "Google News · Bizarre stories"
+    "Google News · Bizarre stories",
+    "Google News · Unusual human stories"
   ],
   "items": [
     {
@@ -37,24 +38,6 @@
       "date": "2026-12-28T18:00:06.000Z"
     },
     {
-      "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
-      "link": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is essential for proper cell function, known as RNA polymerase III, recovers when it b",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/csic-researchers-visua.jpg",
-      "date": "2026-12-28T17:40:06.000Z"
-    },
-    {
-      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
-      "link": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A syst",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/extracting-more-inform-2.jpg",
-      "date": "2026-12-28T17:00:05.000Z"
-    },
-    {
       "title": "Letter mailed in 1967 finally arrives at Toronto address",
       "link": "https://www.upi.com/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691/",
       "source": "UPI · Odd News",
@@ -62,15 +45,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6101798474691/2026/i/17984749013325/v1.5/Letter-mailed-in-1967-finally-arrives-at-Toronto-address.jpg\"> Employees at a bedding store in Toronto were left baffled when a letter mailed in 1967 arrived at the shop earlier ",
       "image": "https://cdnph.upi.com/ph/st/th/6101798474691/2026/i/17984749013325/v1.5/Letter-mailed-in-1967-finally-arrives-at-Toronto-address.jpg",
       "date": "2026-12-28T16:22:33.000Z"
-    },
-    {
-      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
-      "link": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA r",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/comparison-of-chloride.jpg",
-      "date": "2026-12-28T16:20:04.000Z"
     },
     {
       "title": "Routine gas station stop leads to $500,000 lottery prize",
@@ -530,6 +504,15 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
+      "image": "",
+      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
