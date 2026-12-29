@@ -1,15 +1,105 @@
 {
-  "updated": "2026-12-29T13:05:01.052Z",
-  "total": 65,
+  "updated": "2026-12-29T15:56:22.658Z",
+  "total": 69,
   "sources": [
-    "Phys.org",
     "UPI · Odd News",
+    "Phys.org",
     "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Baby born aboard plane offered 18 years of free flights",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4121798559241/2026/upi_com/9b30b09e6974a52a19ca309d691f2ae7/v1.5/Baby-born-aboard-plane-offered-18-years-of-free-flights.jpg\"> A French Caribbean airline announced a baby boy born aboard a plane this month will receive ",
+      "image": "https://cdnph.upi.com/ph/st/th/4121798559241/2026/upi_com/9b30b09e6974a52a19ca309d691f2ae7/v1.5/Baby-born-aboard-plane-offered-18-years-of-free-flights.jpg",
+      "date": "2026-12-29T15:50:47.000Z"
+    },
+    {
+      "title": "Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation",
+      "link": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Understanding how the electronic structure of a catalyst governs its chemical reactivity is a fundamental challenge in chemistry. In the urea oxidation reaction (UOR), nickel-based catalysts have attracted considerable attention for their ability to facilitate",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nickel-catalyzed-urea.jpg",
+      "date": "2026-12-29T15:40:04.000Z"
+    },
+    {
+      "title": "Dentist accepting Pokémon cards as payment for procedures",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5191798556971/2026/i/17985571902805/v1.5/Dentist-accepting-Pokmon-cards-as-payment-for-procedures.jpg\"> A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for ",
+      "image": "https://cdnph.upi.com/ph/st/th/5191798556971/2026/i/17985571902805/v1.5/Dentist-accepting-Pokmon-cards-as-payment-for-procedures.jpg",
+      "date": "2026-12-29T15:14:43.000Z"
+    },
+    {
+      "title": "What day is it? The science of losing track of time between Christmas and New Year's",
+      "link": "https://phys.org/news/2026-12-day-science-track-christmas-year.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "There's a peculiar period between Christmas and New Year's, often dubbed \"Twixmas,\" when the normal rhythm of life has been all but lost. Instead of waking up before the sun has even risen to get ready for work, you may find yourself eating leftover cheese in ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-socks.jpg",
+      "date": "2026-12-29T15:00:01.000Z"
+    },
+    {
+      "title": "Smartphone undamaged after fall from near-space over England",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/guinness-world-records-oppo-phone-dropped-near-space/2701798552856/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2701798552856/2026/i/17985529891313/v1.5/Smartphone-undamaged-after-fall-from-near-space-over-England.jpg\"> A smartphone survived a drop from near-space and was confirmed to still function after landing in the eastern p",
+      "image": "https://cdnph.upi.com/ph/st/th/2701798552856/2026/i/17985529891313/v1.5/Smartphone-undamaged-after-fall-from-near-space-over-England.jpg",
+      "date": "2026-12-29T14:03:58.000Z"
+    },
+    {
+      "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
+      "link": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/waste-sheep-blood-coul.jpg",
+      "date": "2026-12-29T14:00:03.000Z"
+    },
+    {
+      "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
+      "link": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adult-playing-with-toy.jpg",
+      "date": "2026-12-29T13:50:01.000Z"
+    },
+    {
+      "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
+      "link": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked ",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/carbon-clues-how-we-ca.jpg",
+      "date": "2026-12-29T13:40:02.000Z"
+    },
+    {
+      "title": "Watch: Drone operator finds runaway monkey in Missouri",
+      "link": "https://www.upi.com/Odd_News/2026/12/29/escaped-monkey-ripley-county-missouri/2011798550750/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2011798550750/2026/i/17985509309771/v1.5/Drone-operator-finds-runaway-monkey-in-Missouri.jpg\"> Authorities in Missouri confirmed a runaway monkey was successfully located and safely captured on Christmas Day.",
+      "image": "https://cdnph.upi.com/ph/st/th/2011798550750/2026/i/17985509309771/v1.5/Drone-operator-finds-runaway-monkey-in-Missouri.jpg",
+      "date": "2026-12-29T13:29:35.000Z"
+    },
+    {
+      "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+      "link": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not Christmas without a glazed ham.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmasham.jpg",
+      "date": "2026-12-29T13:20:02.000Z"
+    },
     {
       "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
       "link": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
@@ -18,24 +108,6 @@
       "snippet": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, ",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/driving-surface-molecu-1.jpg",
       "date": "2026-12-28T21:00:01.000Z"
-    },
-    {
-      "title": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
-      "link": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dental-wear-reveals-ne.jpg",
-      "date": "2026-12-28T18:40:01.000Z"
-    },
-    {
-      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-      "link": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in sp",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-infrared-detecti.jpg",
-      "date": "2026-12-28T18:00:06.000Z"
     },
     {
       "title": "Letter mailed in 1967 finally arrives at Toronto address",
@@ -272,15 +344,6 @@
       "date": "2026-12-22T14:03:49.000Z"
     },
     {
-      "title": "Loose emu wrangled in Kentucky, officials seek owner",
-      "link": "https://www.upi.com/Odd_News/2026/12/22/murray-kentucky-loose-emu/4831797946853/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg\"> A loose emu spotted wandering through a Kentucky town was successfully captured in a multi-agency operation, and officia",
-      "image": "https://cdnph.upi.com/ph/st/th/4831797946853/2026/i/17979476075226/v1.5/Loose-emu-wrangled-in-Kentucky-officials-seek-owner.jpg",
-      "date": "2026-12-22T13:43:50.000Z"
-    },
-    {
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "source": "ScienceDaily · Strange & Offbeat",
@@ -288,33 +351,6 @@
       "snippet": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily compl",
       "image": "",
       "date": "2026-12-22T03:47:23.000Z"
-    },
-    {
-      "title": "California woman's Doctor Doom collection earns world record",
-      "link": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-doctor-doom/2271797874500/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2271797874500/2026/i/17978746084345/v1.5/California-womans-Doctor-Doom-collection-earns-world-record.jpg\"> A Marvel Comics fan from California earned a Guinness World Records title for her collection of 4,884 pieces of ",
-      "image": "https://cdnph.upi.com/ph/st/th/2271797874500/2026/i/17978746084345/v1.5/California-womans-Doctor-Doom-collection-earns-world-record.jpg",
-      "date": "2026-12-21T17:37:28.000Z"
-    },
-    {
-      "title": "Md. man collects his second big lottery prize in 4 years",
-      "link": "https://www.upi.com/Odd_News/2026/12/21/lotto-maryland-lottery-second-big-win-four-years/4241797874031/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4241797874031/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Md-man-collects-his-second-big-lottery-prize-in-4-years.jpg\"> A Maryland man collected a $50,000 prize from a scratch-off lottery ticket less than four years ",
-      "image": "https://cdnph.upi.com/ph/st/th/4241797874031/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Md-man-collects-his-second-big-lottery-prize-in-4-years.jpg",
-      "date": "2026-12-21T17:28:42.000Z"
-    },
-    {
-      "title": "Neighborhood's Christmas tradition started with an abandoned toilet",
-      "link": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/6381797873163/2026/i/17978735961386/v1.5/Neighborhoods-Christmas-tradition-started-with-an-abandoned-toilet.jpg\"> A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting wit",
-      "image": "https://cdnph.upi.com/ph/st/th/6381797873163/2026/i/17978735961386/v1.5/Neighborhoods-Christmas-tradition-started-with-an-abandoned-toilet.jpg",
-      "date": "2026-12-21T17:20:28.000Z"
     },
     {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
