@@ -1,15 +1,68 @@
 {
-  "updated": "2026-12-30T13:03:27.177Z",
-  "total": 65,
+  "updated": "2026-12-30T15:56:23.278Z",
+  "total": 63,
   "sources": [
+    "UPI · Odd News",
     "Phys.org",
     "ScienceDaily · Strange & Offbeat",
-    "UPI · Odd News",
     "BBC · Science & Environment",
-    "Google News · Bizarre stories",
-    "Google News · Unusual human stories"
+    "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Watch: British Columbia's most unsual 911 calls include raccoon being chased",
+      "link": "https://www.upi.com/Odd_News/2026/12/30/canada-e-comm-british-columbia-most-usual-911-calls/1851798643503/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1851798643503/2026/upi/1e57242eb701479fb5d1c21896c917bf/v1.5/British-Columbias-most-unsual-911-calls-include-raccoon-being-chased.jpg\"> British Columbia's 911 operator revealed the most unusual emergency calls of 2026, ",
+      "image": "https://cdnph.upi.com/ph/st/th/1851798643503/2026/upi/1e57242eb701479fb5d1c21896c917bf/v1.5/British-Columbias-most-unsual-911-calls-include-raccoon-being-chased.jpg",
+      "date": "2026-12-30T15:14:38.000Z"
+    },
+    {
+      "title": "Century-old unfinished manuscript asks how money began",
+      "link": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-greek-mortgage-stone.jpg",
+      "date": "2026-12-30T15:00:01.000Z"
+    },
+    {
+      "title": "Look: Goose stuck to ice rescued from Nebraska retention pond",
+      "link": "https://www.upi.com/Odd_News/2026/12/30/goose-stuck-to-ice-frozen-pond-nebraska/8531798642055/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8531798642055/2026/i/17986425217962/v1.5/Goose-stuck-to-ice-rescued-from-Nebraska-retention-pond.jpg\"> Firefighters in Nebraska responded to a frozen retention pond in Grand Island to rescue a goose stick out on the ice",
+      "image": "https://cdnph.upi.com/ph/st/th/8531798642055/2026/i/17986425217962/v1.5/Goose-stuck-to-ice-rescued-from-Nebraska-retention-pond.jpg",
+      "date": "2026-12-30T14:56:51.000Z"
+    },
+    {
+      "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+      "link": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint ra",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-radio-bubbles-of.jpg",
+      "date": "2026-12-30T14:30:02.000Z"
+    },
+    {
+      "title": "Watch: Teenager writes record-breaking 369 words on a sticky note",
+      "link": "https://www.upi.com/Odd_News/2026/12/30/guinness-world-records-most-words-written-sticky-note/7951798638445/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/7951798638445/2026/i/17986386487572/v1.5/Teenager-writes-record-breaking-369-words-on-a-sticky-note.jpg\"> A 15-year-old boy from China broke a Guinness World Record by etching 369 different English words on a single sta",
+      "image": "https://cdnph.upi.com/ph/st/th/7951798638445/2026/i/17986386487572/v1.5/Teenager-writes-record-breaking-369-words-on-a-sticky-note.jpg",
+      "date": "2026-12-30T13:51:10.000Z"
+    },
+    {
+      "title": "Look: Sea lion pup found exploring California parking lot in early morning",
+      "link": "https://www.upi.com/Odd_News/2026/12/30/sea-lion-pup-seal-Ventura-california/5191798636912/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5191798636912/2026/i/17986370357523/v1.5/Sea-lion-pup-found-exploring-California-parking-lot-in-early-morning.jpg\"> Police in California used a dog leash and a small jacket to coax a sea lion pup into returning to the b",
+      "image": "https://cdnph.upi.com/ph/st/th/5191798636912/2026/i/17986370357523/v1.5/Sea-lion-pup-found-exploring-California-parking-lot-in-early-morning.jpg",
+      "date": "2026-12-30T13:26:09.000Z"
+    },
     {
       "title": "When machines find the proof, who does the understanding?",
       "link": "https://phys.org/news/2026-12-machines-proof.html",
@@ -65,15 +118,6 @@
       "date": "2026-12-29T16:06:58.000Z"
     },
     {
-      "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
-      "link": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the align",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-impression-of-2.jpg",
-      "date": "2026-12-29T16:00:10.000Z"
-    },
-    {
       "title": "Baby born aboard plane offered 18 years of free flights",
       "link": "https://www.upi.com/Odd_News/2026/12/29/france-air-caraibes-baby-born-on-plane-free-flights/4121798559241/",
       "source": "UPI · Odd News",
@@ -83,15 +127,6 @@
       "date": "2026-12-29T15:50:47.000Z"
     },
     {
-      "title": "Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation",
-      "link": "https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Understanding how the electronic structure of a catalyst governs its chemical reactivity is a fundamental challenge in chemistry. In the urea oxidation reaction (UOR), nickel-based catalysts have attracted considerable attention for their ability to facilitate",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nickel-catalyzed-urea.jpg",
-      "date": "2026-12-29T15:40:04.000Z"
-    },
-    {
       "title": "Dentist accepts Pokémon cards as payment for procedures",
       "link": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
       "source": "UPI · Odd News",
@@ -99,15 +134,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5191798556971/2026/i/17985571902805/v1.5/Dentist-accepts-Pokmon-cards-as-payment-for-procedures.jpg\"> A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for pr",
       "image": "https://cdnph.upi.com/ph/st/th/5191798556971/2026/i/17985571902805/v1.5/Dentist-accepts-Pokmon-cards-as-payment-for-procedures.jpg",
       "date": "2026-12-29T15:14:43.000Z"
-    },
-    {
-      "title": "What day is it? The science of losing track of time between Christmas and New Year's",
-      "link": "https://phys.org/news/2026-12-day-science-track-christmas-year.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "There's a peculiar period between Christmas and New Year's, often dubbed \"Twixmas,\" when the normal rhythm of life has been all but lost. Instead of waking up before the sun has even risen to get ready for work, you may find yourself eating leftover cheese in ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-socks.jpg",
-      "date": "2026-12-29T15:00:01.000Z"
     },
     {
       "title": "Smartphone undamaged after fall from near-space over England",
@@ -272,24 +298,6 @@
       "date": "2026-12-23T19:24:41.000Z"
     },
     {
-      "title": "Kitten rescued after 24 hours stranded in tree",
-      "link": "https://www.upi.com/Odd_News/2026/12/23/devon-and-somerset-taunton-kitten-tree/4271798038062/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4271798038062/2026/i/17980381564600/v1.5/Kitten-rescued-after-24-hours-stranded-in-tree.jpg\"> Firefighters in England responded to a neighborhood to rescue a young kitten that climbed high up in a tree and became strand",
-      "image": "https://cdnph.upi.com/ph/st/th/4271798038062/2026/i/17980381564600/v1.5/Kitten-rescued-after-24-hours-stranded-in-tree.jpg",
-      "date": "2026-12-23T15:03:33.000Z"
-    },
-    {
-      "title": "Look: Calf's sinkhole rescue leads to underground cave discovery in Tenn.",
-      "link": "https://www.upi.com/Odd_News/2026/12/23/calf-rescue-sinkhole-cave-system/3791798033938/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3791798033938/2026/i/17980340936246/v1.5/Calfs-sinkhole-rescue-leads-to-underground-cave-discovery-in-Tenn.jpg\"> A calf's unexpected trip into a Tennessee sinkhole led rescuers to an unexpected discovery: a previously-u",
-      "image": "https://cdnph.upi.com/ph/st/th/3791798033938/2026/i/17980340936246/v1.5/Calfs-sinkhole-rescue-leads-to-underground-cave-discovery-in-Tenn.jpg",
-      "date": "2026-12-23T13:55:37.000Z"
-    },
-    {
       "title": "Mistletoe claims world record for its super-sized genome",
       "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -306,24 +314,6 @@
       "snippet": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread i",
       "image": "",
       "date": "2026-12-22T18:40:30.000Z"
-    },
-    {
-      "title": "Look: Owl attempts to grab chihuahua, crashes into parked car",
-      "link": "https://www.upi.com/Odd_News/2026/12/22/owl-chihuahua-front-grille-car-georgia/2041797954379/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2041797954379/2026/i/17979544784178/v1.5/Owl-attempts-to-grab-chihuahua-crashes-into-parked-car.jpg\"> Animal rescuers in Georgia were called out to help an owl that attempted to grab a chihuahua but instead wound up stu",
-      "image": "https://cdnph.upi.com/ph/st/th/2041797954379/2026/i/17979544784178/v1.5/Owl-attempts-to-grab-chihuahua-crashes-into-parked-car.jpg",
-      "date": "2026-12-22T15:48:36.000Z"
-    },
-    {
-      "title": "Ohio woman's $100,000 lottery ticket was a birthday present",
-      "link": "https://www.upi.com/Odd_News/2026/12/22/lotto-ohio-lottery-birthday-present/8611797953970/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8611797953970/2026/i/17979540292679/v1.5/Ohio-womans-100000-lottery-ticket-was-a-birthday-present.jpg\"> An Ohio woman scored a $100,000 prize from a scratch-off lottery ticket she received as a birthday gift.",
-      "image": "https://cdnph.upi.com/ph/st/th/8611797953970/2026/i/17979540292679/v1.5/Ohio-womans-100000-lottery-ticket-was-a-birthday-present.jpg",
-      "date": "2026-12-22T15:41:14.000Z"
     },
     {
       "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
@@ -531,15 +521,6 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
-    },
-    {
-      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
-      "source": "Google News · Unusual human stories",
-      "category": "Human curiosities",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
-      "image": "",
-      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
