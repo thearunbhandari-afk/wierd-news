@@ -1,15 +1,24 @@
 {
-  "updated": "2026-12-30T09:55:31.958Z",
-  "total": 68,
+  "updated": "2026-12-30T13:03:27.177Z",
+  "total": 65,
   "sources": [
+    "Phys.org",
     "ScienceDaily · Strange & Offbeat",
     "UPI · Odd News",
-    "Phys.org",
     "BBC · Science & Environment",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "When machines find the proof, who does the understanding?",
+      "link": "https://phys.org/news/2026-12-machines-proof.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G. H. Hardy, soon realized that the author had seen something in mathematics that mo",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-machines-find-the.jpg",
+      "date": "2026-12-30T13:00:01.000Z"
+    },
     {
       "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
       "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
@@ -110,33 +119,6 @@
       "date": "2026-12-29T14:03:58.000Z"
     },
     {
-      "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
-      "link": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/waste-sheep-blood-coul.jpg",
-      "date": "2026-12-29T14:00:03.000Z"
-    },
-    {
-      "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
-      "link": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adult-playing-with-toy.jpg",
-      "date": "2026-12-29T13:50:01.000Z"
-    },
-    {
-      "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
-      "link": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked ",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/carbon-clues-how-we-ca.jpg",
-      "date": "2026-12-29T13:40:02.000Z"
-    },
-    {
       "title": "Watch: Drone operator finds runaway monkey in Missouri",
       "link": "https://www.upi.com/Odd_News/2026/12/29/escaped-monkey-ripley-county-missouri/2011798550750/",
       "source": "UPI · Odd News",
@@ -144,15 +126,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2011798550750/2026/i/17985509309771/v1.5/Drone-operator-finds-runaway-monkey-in-Missouri.jpg\"> Authorities in Missouri confirmed a runaway monkey was successfully located and safely captured on Christmas Day.",
       "image": "https://cdnph.upi.com/ph/st/th/2011798550750/2026/i/17985509309771/v1.5/Drone-operator-finds-runaway-monkey-in-Missouri.jpg",
       "date": "2026-12-29T13:29:35.000Z"
-    },
-    {
-      "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
-      "link": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not Christmas without a glazed ham.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmasham.jpg",
-      "date": "2026-12-29T13:20:02.000Z"
     },
     {
       "title": "Even a broken link can trigger a dangerous AI “meltdown”",
