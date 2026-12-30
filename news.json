@@ -1,13 +1,23 @@
 {
-  "updated": "2026-12-30T18:58:24.827Z",
-  "total": 62,
+  "updated": "2026-12-30T21:49:38.477Z",
+  "total": 66,
   "sources": [
-    "UPI · Odd News",
     "Phys.org",
+    "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment"
+    "BBC · Science & Environment",
+    "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+      "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microscopic-tooth-mark.jpg",
+      "date": "2026-12-30T20:00:02.000Z"
+    },
     {
       "title": "2026's 'most memorable' power outages include 'ghost' tangled in lines",
       "link": "https://www.upi.com/Odd_News/2026/12/30/canada-british-columbia-hydro-most-memorable-outages/7061798652074/",
@@ -513,6 +523,15 @@
       "date": "2026-12-13T00:55:40.000Z"
     },
     {
+      "title": "Researchers stunned as shark vomits up bizarre land animal never expected at sea in world-first discovery – but how did it catch and swallow it? - BBC Wildlife Magazine",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvMEQydw?oc=5",
+      "source": "Google News · Bizarre stories",
+      "category": "Curious stories",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNqMXNvUFQtRzhrclMtT1hqdU1vazY1X3FTNFRyU05QNmIyWklQQUxPUk9feHBsSFJnenZPMFVYY3hWSzhReTNFcFZsQk9aWlFBWHhBMm5OMHBidHBPUWZSVmRCQmVPa09vcmZibHhtR01rcTItNDlvQ3NkVHA2aTNQa2FGQWl0YjJVZ2k0VEZmQU5rS3Z1RlRvME",
+      "image": "",
+      "date": "2026-12-11T08:00:00.000Z"
+    },
+    {
       "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
       "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -565,6 +584,24 @@
       "snippet": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, ",
       "image": "",
       "date": "2026-12-04T17:53:21.000Z"
+    },
+    {
+      "title": "Tesco Clubcard gives criminals away after police dog makes bizarre discovery - Daily Record",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBngFBVV95cUxPNVgyRFVra25ndVRGZDVaV1N4cVRzY0dnaFo5SUd1TS1fNDFvTmM4WVd5MjdJaUhlbWkxOW52cFFWWnlvaE9Ud2VMOVFjQktNNmtpMjZpeDJWWTEweGpxRzBibXdocnlKTTBjV0JjQU1FaXVkNEVGVUViVnhuamZ4ek5BUzVldUEzRzBYT0twc1o0b3NWUkZsRDVveG5jdw?oc=5",
+      "source": "Google News · Bizarre stories",
+      "category": "Curious stories",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0JLUmkzREtXLUdEcllfOHdUTDY5NWhsWWx6MDIwMG9uaDBJZ1pDcHB3X3pZRUFMNEZCOFMzRFlDNUJHTnE3TXpqOWxYa1dBZ1NzeVlNSW1HMWJ3em1qeDAtOVM5WkZIOHhyS01RY3hIaS1IVHRwa3ZuQlhnS3lJS3gyd0xNbzl6ajZxa2QyNkMyRUFuU09OWdIBng",
+      "image": "",
+      "date": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "This translucent, bizarre tentacled creature lives in the deep sea. Scientists just found something unusual under its ‘skin’ - BBC Wildlife Magazine",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5",
+      "source": "Google News · Bizarre stories",
+      "category": "Curious stories",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlViaktEeWJJR1puTHRZUlU5NGRwbm9yaGhuVllhYWtJb0pSLVVHYlB0S1dGSTA3ZXh2TVlMV29rVXJFeW9lLTBnV0l4cUhrNzFhWEtKQWU3VWRVVjNCN1FpOXNTY2FsT1VkM2dYcG5nZXpXaHBHQmw0Q05XMUtYbjk1OUM?oc=5\" target=\"_blank\">This tra",
+      "image": "",
+      "date": "2026-11-22T08:00:00.000Z"
     }
   ]
 }
