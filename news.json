@@ -1,14 +1,59 @@
 {
-  "updated": "2026-12-31T13:01:30.671Z",
-  "total": 69,
+  "updated": "2026-12-31T15:55:03.694Z",
+  "total": 70,
   "sources": [
-    "Phys.org",
-    "BBC · Science & Environment",
     "UPI · Odd News",
+    "BBC · Science & Environment",
+    "Phys.org",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Watch: Wild horses rescued after falling through ice in Wyoming",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/wyoming-wild-horses-lake-ice-rescue/1531798731895/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1531798731895/2026/i/17987320302009/v1.5/Wild-horses-rescued-after-falling-through-ice-in-Wyoming.jpg\"> Volunteers dedicated to preservation of wild horses in Wyoming teamed up to rescue two equines that wandered onto a",
+      "image": "https://cdnph.upi.com/ph/st/th/1531798731895/2026/i/17987320302009/v1.5/Wild-horses-rescued-after-falling-through-ice-in-Wyoming.jpg",
+      "date": "2026-12-31T15:47:27.000Z"
+    },
+    {
+      "title": "Look: Two-story houseboat washes up next to Boston airport runway",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8291798729409/2026/i/17987296068950/v1.5/Two-story-houseboat-washes-up-next-to-Boston-airport-runway.jpg\"> Boston's Logan International Airport shared a photo of an unusual visitor brought in by this week's nor'easter -",
+      "image": "https://cdnph.upi.com/ph/st/th/8291798729409/2026/i/17987296068950/v1.5/Two-story-houseboat-washes-up-next-to-Boston-airport-runway.jpg",
+      "date": "2026-12-31T15:07:03.000Z"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "date": "2026-12-31T14:48:18.000Z"
+    },
+    {
+      "title": "Watch: Bird gets into seafood case at Texas store, steals a shrimp",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1591798727052/2026/i/17987272726260/v1.5/Bird-gets-into-seafood-case-at-Texas-store-steals-a-shrimp.jpg\"> A visitor to an H-E-B grocery store in Frisco, Texas, recorded video showing a bird helping itself to some fresh ",
+      "image": "https://cdnph.upi.com/ph/st/th/1591798727052/2026/i/17987272726260/v1.5/Bird-gets-into-seafood-case-at-Texas-store-steals-a-shrimp.jpg",
+      "date": "2026-12-31T14:31:37.000Z"
+    },
+    {
+      "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+      "link": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that e",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/figure-1-a-bottomless.jpg",
+      "date": "2026-12-31T13:20:02.000Z"
+    },
     {
       "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
       "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
@@ -17,15 +62,6 @@
       "snippet": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrat",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
       "date": "2026-12-31T12:20:01.000Z"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "date": "2026-12-31T02:19:56.000Z"
     },
     {
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
@@ -323,33 +359,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg\"> A Virginia man used the mileage on his car when he chose his numbers for a Pick 5 lottery drawing",
       "image": "https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg",
       "date": "2026-12-24T13:26:25.000Z"
-    },
-    {
-      "title": "Watch: Squirrel spotted eating slice of pizza in Ontario tree",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/canada-squirrel-pizza-hamilton-ontario/9091798117721/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9091798117721/2026/i/17981179529529/v1.5/Squirrel-spotted-eating-slice-of-pizza-in-Ontario-tree.jpg\"> An Ontario man captured video when he spotted a squirrel sitting in a tree and enjoying an unusual lunch -- an entire",
-      "image": "https://cdnph.upi.com/ph/st/th/9091798117721/2026/i/17981179529529/v1.5/Squirrel-spotted-eating-slice-of-pizza-in-Ontario-tree.jpg",
-      "date": "2026-12-24T13:12:57.000Z"
-    },
-    {
-      "title": "Watch: Japanese robot solves Rubik's cube in .081 seconds",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/japan-guinness-world-records-robot-puzzle-cube/9321798117045/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/9321798117045/2026/i/17981172081393/v1.5/Japanese-robot-solves-Rubiks-cube-in-081-seconds.jpg\"> The Mitsubishi Electric Corporation recaptured a Guinness World Records title when its robot solved a Rubik's cube in .081 ",
-      "image": "https://cdnph.upi.com/ph/st/th/9321798117045/2026/i/17981172081393/v1.5/Japanese-robot-solves-Rubiks-cube-in-081-seconds.jpg",
-      "date": "2026-12-24T13:00:32.000Z"
-    },
-    {
-      "title": "Watch: Huge lizard found in rafters at home under construction",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/australia-sunshine-coast-snake-catchers-lizard-rafters/1111798114509/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1111798114509/2026/i/17981146352218/v1.5/Huge-lizard-found-in-rafters-at-home-under-construction.jpg\"> An Australian reptile wrangler was called out to a house under construction to remove a massive goanna lizard found ",
-      "image": "https://cdnph.upi.com/ph/st/th/1111798114509/2026/i/17981146352218/v1.5/Huge-lizard-found-in-rafters-at-home-under-construction.jpg",
-      "date": "2026-12-24T12:17:43.000Z"
     },
     {
       "title": "Mistletoe claims world record for its super-sized genome",
