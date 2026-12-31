@@ -1,14 +1,32 @@
 {
-  "updated": "2026-12-30T21:49:38.477Z",
-  "total": 66,
+  "updated": "2026-12-31T01:05:30.542Z",
+  "total": 68,
   "sources": [
+    "BBC · Science & Environment",
     "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "BBC · Science & Environment",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Organisers halt Rose Parade as relentless storm pummels California",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "date": "2026-12-31T01:04:56.000Z"
+    },
+    {
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
+      "date": "2026-12-31T00:10:50.000Z"
+    },
     {
       "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
       "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
