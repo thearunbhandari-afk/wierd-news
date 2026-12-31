@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-31T09:56:33.238Z",
-  "total": 68,
+  "updated": "2026-12-31T13:01:30.671Z",
+  "total": 69,
   "sources": [
-    "BBC · Science & Environment",
     "Phys.org",
+    "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrat",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
+      "date": "2026-12-31T12:20:01.000Z"
+    },
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
