@@ -1,14 +1,50 @@
 {
-  "updated": "2026-12-31T15:55:03.694Z",
-  "total": 70,
+  "updated": "2026-12-31T18:54:26.141Z",
+  "total": 71,
   "sources": [
     "UPI · Odd News",
     "BBC · Science & Environment",
-    "Phys.org",
     "ScienceDaily · Strange & Offbeat",
+    "Phys.org",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Watch: Family finds large python hiding behind toilet paper",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/australia-sunshine-coast-snake-catchers-python-toilet-paper/2721798736885/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2721798736885/2026/i/17987370021139/v1.5/Family-finds-large-python-hiding-behind-toilet-paper.jpg\"> An Australian reptile wrangler captured video of an unusual early morning call involving a python that found its way in",
+      "image": "https://cdnph.upi.com/ph/st/th/2721798736885/2026/i/17987370021139/v1.5/Family-finds-large-python-hiding-behind-toilet-paper.jpg",
+      "date": "2026-12-31T17:11:07.000Z"
+    },
+    {
+      "title": "Woman wins $100,000 lottery prize from holiday gift exchange",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/lotto-massachusetts-state-lottery-christmas-gift/1181798734588/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/1181798734588/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-from-holiday-gift-exchange.jpg\"> A Vermont woman visiting Massachusetts for the holidays wound up winning $100,000 from a scra",
+      "image": "https://cdnph.upi.com/ph/st/th/1181798734588/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Woman-wins-100000-lottery-prize-from-holiday-gift-exchange.jpg",
+      "date": "2026-12-31T16:31:29.000Z"
+    },
+    {
+      "title": "Wildcats breed in England for first time in a century",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png",
+      "date": "2026-12-31T16:30:59.000Z"
+    },
+    {
+      "title": "Watch: 'Magic: The Gathering' player collects over 150,000 of the same card",
+      "link": "https://www.upi.com/Odd_News/2026/12/31/guinness-world-records-magic-the-gathering-single-card/8781798732633/",
+      "source": "UPI · Odd News",
+      "category": "Odd news",
+      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/8781798732633/2026/i/17987327763099/v1.5/Magic-The-Gathering-player-collects-over-150000-of-the-same-card.jpg\"> A dedicated fan of the card game \"Magic: The Gathering\" earned a Guinness World Record for amassing a colle",
+      "image": "https://cdnph.upi.com/ph/st/th/8781798732633/2026/i/17987327763099/v1.5/Magic-The-Gathering-player-collects-over-150000-of-the-same-card.jpg",
+      "date": "2026-12-31T16:01:05.000Z"
+    },
     {
       "title": "Watch: Wild horses rescued after falling through ice in Wyoming",
       "link": "https://www.upi.com/Odd_News/2026/12/31/wyoming-wild-horses-lake-ice-rescue/1531798731895/",
@@ -37,6 +73,15 @@
       "date": "2026-12-31T14:48:18.000Z"
     },
     {
+      "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A mysterious snake-like amphibian that spends most of its life underground has been identified as a new species in Brazil. Scientists discovered that the creature had been hiding in plain sight for more than a century, with specimens mistakenly classified as a",
+      "image": "",
+      "date": "2026-12-31T14:48:01.000Z"
+    },
+    {
       "title": "Watch: Bird gets into seafood case at Texas store, steals a shrimp",
       "link": "https://www.upi.com/Odd_News/2026/12/31/bird-H-E-B-store-frisco-texas/1591798727052/",
       "source": "UPI · Odd News",
@@ -62,6 +107,15 @@
       "snippet": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrat",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
       "date": "2026-12-31T12:20:01.000Z"
+    },
+    {
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wipin",
+      "image": "",
+      "date": "2026-12-31T09:07:41.000Z"
     },
     {
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
@@ -334,33 +388,6 @@
       "date": "2026-12-27T15:58:36.000Z"
     },
     {
-      "title": "Watch: 'Poo Poo Pee Pee House' brings holiday levity to Minneapolis",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/minneapolis-christmas-poo-poo-pee-pee-house/3521798129845/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/3521798129845/2026/i/17981304505287/v1.5/Poo-Poo-Pee-Pee-House-brings-holiday-levity-to-Minneapolis.jpg\"> A Minnesota woman's annual humorous holiday display has earned her home an unusual nickname: \"The Poo Poo Pee Pee",
-      "image": "https://cdnph.upi.com/ph/st/th/3521798129845/2026/i/17981304505287/v1.5/Poo-Poo-Pee-Pee-House-brings-holiday-levity-to-Minneapolis.jpg",
-      "date": "2026-12-24T16:41:08.000Z"
-    },
-    {
-      "title": "NORAD tracks Santa Claus' journey for a 71st year",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/norad-santa-tracker-live/2141798119139/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/2141798119139/2026/i/17981193195010/v1.5/NORAD-tracks-Santa-Claus-journey-for-a-71st-year.jpg\"> The North American Aerospace Defense Command, or NORAD, kicked off its 71st annual mission to track Santa Claus' journey ac",
-      "image": "https://cdnph.upi.com/ph/st/th/2141798119139/2026/i/17981193195010/v1.5/NORAD-tracks-Santa-Claus-journey-for-a-71st-year.jpg",
-      "date": "2026-12-24T13:37:30.000Z"
-    },
-    {
-      "title": "Car mileage numbers earn Va. man a $100,000 lottery prize",
-      "link": "https://www.upi.com/Odd_News/2026/12/24/lotto-virginia-lottery-mileage-pick-5/4181798118692/",
-      "source": "UPI · Odd News",
-      "category": "Odd news",
-      "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg\"> A Virginia man used the mileage on his car when he chose his numbers for a Pick 5 lottery drawing",
-      "image": "https://cdnph.upi.com/ph/st/th/4181798118692/2026/upi/5aa2b9513db5a0d524ca7f3b63140bd4/v1.5/Car-mileage-numbers-earn-Va-man-a-100000-lottery-prize.jpg",
-      "date": "2026-12-24T13:26:25.000Z"
-    },
-    {
       "title": "Mistletoe claims world record for its super-sized genome",
       "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -602,24 +629,6 @@
       "snippet": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the b",
       "image": "",
       "date": "2026-12-09T04:22:14.000Z"
-    },
-    {
-      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the tr",
-      "image": "",
-      "date": "2026-12-05T16:49:51.000Z"
-    },
-    {
-      "title": "Scientists discover fish from the 1800s still swimming in an American river",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, ",
-      "image": "",
-      "date": "2026-12-04T17:53:21.000Z"
     },
     {
       "title": "Tesco Clubcard gives criminals away after police dog makes bizarre discovery - Daily Record",
