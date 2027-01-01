@@ -1,14 +1,23 @@
 {
-  "updated": "2027-01-01T15:54:52.247Z",
-  "total": 72,
+  "updated": "2027-01-01T18:55:37.608Z",
+  "total": 73,
   "sources": [
+    "Phys.org",
     "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "Phys.org",
     "Google News · Bizarre stories"
   ],
   "items": [
+    {
+      "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+      "link": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+      "source": "Phys.org",
+      "category": "Science & discoveries",
+      "snippet": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/emperor-penguin-bone-f.jpg",
+      "date": "2027-01-01T17:20:01.000Z"
+    },
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
