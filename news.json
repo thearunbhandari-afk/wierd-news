@@ -1,12 +1,13 @@
 {
-  "updated": "2027-01-01T18:55:37.608Z",
+  "updated": "2027-01-01T21:43:43.022Z",
   "total": 73,
   "sources": [
     "Phys.org",
     "BBC · Science & Environment",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
-    "Google News · Bizarre stories"
+    "Google News · Bizarre stories",
+    "Google News · Unusual human stories"
   ],
   "items": [
     {
@@ -242,15 +243,6 @@
       "snippet": "<img src=\"https://cdnph.upi.com/ph/st/th/5191798636912/2026/i/17986370357523/v1.5/Sea-lion-pup-found-exploring-California-parking-lot-in-early-morning.jpg\"> Police in California used a dog leash and a small jacket to coax a sea lion pup into returning to the b",
       "image": "https://cdnph.upi.com/ph/st/th/5191798636912/2026/i/17986370357523/v1.5/Sea-lion-pup-found-exploring-California-parking-lot-in-early-morning.jpg",
       "date": "2026-12-30T13:26:09.000Z"
-    },
-    {
-      "title": "When machines find the proof, who does the understanding?",
-      "link": "https://phys.org/news/2026-12-machines-proof.html",
-      "source": "Phys.org",
-      "category": "Science & discoveries",
-      "snippet": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G. H. Hardy, soon realized that the author had seen something in mathematics that mo",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/when-machines-find-the.jpg",
-      "date": "2026-12-30T13:00:01.000Z"
     },
     {
       "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
@@ -629,6 +621,15 @@
       "snippet": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surp",
       "image": "",
       "date": "2026-12-10T12:52:44.000Z"
+    },
+    {
+      "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary” - Vogue",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5",
+      "source": "Google News · Unusual human stories",
+      "category": "Human curiosities",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
+      "image": "",
+      "date": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
