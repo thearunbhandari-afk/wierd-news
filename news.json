@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:15:31.846Z",
+  "updated": "2027-01-01T04:00:27.475Z",
   "total": 73,
   "sources": [
     "BBC · Science & Environment",
@@ -11,6 +11,15 @@
   ],
   "items": [
     {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "date": "2027-01-01T02:43:08.000Z"
+    },
+    {
       "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
       "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
@@ -18,15 +27,6 @@
       "snippet": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
       "date": "2026-12-31T19:11:20.000Z"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC · Science & Environment",
-      "category": "Science & nature",
-      "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "date": "2026-12-31T18:59:27.000Z"
     },
     {
       "title": "Watch: Family finds large python hiding behind toilet paper",
