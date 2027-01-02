@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T01:05:59.829Z",
-  "total": 74,
+  "updated": "2027-01-02T03:54:27.876Z",
+  "total": 75,
   "sources": [
     "BBC · Science & Environment",
     "Phys.org",
@@ -10,6 +10,15 @@
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+      "date": "2027-01-02T01:17:07.000Z"
+    },
     {
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
