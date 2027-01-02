@@ -1,15 +1,24 @@
 {
-  "updated": "2027-01-02T12:55:35.315Z",
+  "updated": "2027-01-02T15:41:16.191Z",
   "total": 75,
   "sources": [
+    "ScienceDaily · Strange & Offbeat",
     "BBC · Science & Environment",
     "Phys.org",
     "UPI · Odd News",
-    "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "This tiny mouse lives where scientists thought mammals couldn’t survive",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010448.htm",
+      "source": "ScienceDaily · Strange & Offbeat",
+      "category": "Weird science",
+      "snippet": "A tiny mouse living at astonishing elevations in the Andes is rewriting what scientists thought possible for mammalian life. Despite freezing temperatures, dangerously low oxygen levels, and scarce food, these mice survive thanks to a remarkable combination of",
+      "image": "",
+      "date": "2027-01-02T13:00:09.000Z"
+    },
     {
       "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
       "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
@@ -20,7 +29,7 @@
       "date": "2027-01-02T01:17:07.000Z"
     },
     {
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC · Science & Environment",
       "category": "Science & nature",
@@ -648,15 +657,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYjVwM3BMRFFid0FHWTVDWm0tczFXdDFsRUVIcTVoWEZJbHMxSmFoNUduMWZhb0tRN0dMa2lvcDEyemNEUHZFN2M1N0gtV1RqU1R4RGVxQ044SVV4aDhPY3hjZlloc0hwUktiZFFEVEl6VHdyVE1XRDM3cmxtRVMzanNB?oc=5\" target=\"_blank\">66 Runway L",
       "image": "",
       "date": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-      "source": "ScienceDaily · Strange & Offbeat",
-      "category": "Weird science",
-      "snippet": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings s",
-      "image": "",
-      "date": "2026-12-09T11:45:25.000Z"
     },
     {
       "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
