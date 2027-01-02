@@ -1,15 +1,24 @@
 {
-  "updated": "2027-01-01T21:43:43.022Z",
-  "total": 73,
+  "updated": "2027-01-02T01:05:59.829Z",
+  "total": 74,
   "sources": [
-    "Phys.org",
     "BBC · Science & Environment",
+    "Phys.org",
     "UPI · Odd News",
     "ScienceDaily · Strange & Offbeat",
     "Google News · Bizarre stories",
     "Google News · Unusual human stories"
   ],
   "items": [
+    {
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC · Science & Environment",
+      "category": "Science & nature",
+      "snippet": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+      "date": "2027-01-01T21:48:47.000Z"
+    },
     {
       "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
       "link": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
